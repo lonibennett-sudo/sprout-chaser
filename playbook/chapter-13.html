@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 13: Disease Management — The Gardener’s Playbook | Sprout Chaser</title>
+<meta name="claude:search" content="Chapter 13 of the Sprout Chaser Gardener’s Playbook, Disease Management. A wide reading page with a chapter sidebar, checklist, trusted resources and previous and next chapter links.">
+<style>
+:root {
+  --bf: #283618;
+  --ol: #606C38;
+  --cw: #BC6C25;
+  --sc: #DDA15E;
+  --pb: #171009;
+  --cream: #FAF6EE;
+  --warm: #F5EFE3;
+  --light-ol: #EDF0E4;
+  --light-cw: #FDF3E7;
+  --border: rgba(40,54,24,0.13);
+  --border-med: rgba(40,54,24,0.22);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--cream); font-family: 'Geologica', sans-serif; color: var(--pb); }
+
+.site-nav { background: var(--cream); border-bottom: 1px solid var(--border); padding: 0 2.5rem; position: sticky; top: 0; z-index: 50; }
+.nav-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 48px; }
+.nav-brand { font-family: 'Life Savers', cursive; font-weight: 800; font-size: 1rem; color: var(--bf); text-decoration: none; letter-spacing: .02em; }
+.nav-right { display: flex; align-items: center; gap: 1.5rem; }
+.nav-chapter { font-size: 0.72rem; color: var(--ol); font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
+.nav-progress { display: flex; gap: 3px; }
+.prog-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border-med); }
+.prog-dot.done { background: var(--bf); }
+.prog-dot.active { background: var(--ol); }
+
+.chapter-wrap { max-width: 780px; margin: 0 auto; padding: 0 2.5rem; }
+.opener { padding: 4rem 0 0; border-bottom: 1px solid var(--border); margin-bottom: 3.5rem; }
+.opener-eyebrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+.eyebrow-rule { width: 32px; height: 2px; background: var(--cw); }
+.eyebrow-text { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cw); font-weight: 600; }
+.chapter-title { font-family: 'Life Savers', cursive; font-size: clamp(3rem, 8vw, 4.5rem); font-weight: 800; color: var(--bf); line-height: 1.0; margin-bottom: 2rem; letter-spacing: .02em; }
+.chapter-title span { color: var(--ol); }
+.opener-deck { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding-bottom: 3rem; align-items: start; }
+.deck-lead { font-size: 1.15rem; line-height: 1.65; color: var(--bf); font-weight: 400; }
+.deck-lead strong { font-weight: 600; }
+.deck-right p { font-size: 0.9rem; line-height: 1.75; color: #4a3f2a; font-weight: 300; }
+
+.img-placeholder { background: var(--light-ol); border: 1px dashed var(--border-med); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; color: var(--ol); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+
+.body-content { padding-bottom: 3rem; }
+.section-head { display: flex; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; margin-top: 3rem; }
+.section-head:first-child { margin-top: 0; }
+.section-num-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; white-space: nowrap; padding-top: 0.3rem; }
+.section-head h2 { font-family: 'Life Savers', cursive; font-size: 1.6rem; font-weight: 700; color: var(--bf); line-height: 1.15; letter-spacing: .02em; }
+
+.prose { font-size: 0.95rem; line-height: 1.85; color: #2e2718; font-weight: 300; margin-bottom: 1.1rem; }
+.prose strong { color: var(--bf); font-weight: 600; }
+.prose em { color: var(--ol); font-style: italic; }
+
+.pull-quote { border-left: 3px solid var(--cw); margin: 2rem 0; padding: 0.5rem 0 0.5rem 1.75rem; }
+.pull-quote p { font-family: 'Life Savers', cursive; font-size: 1.35rem; font-weight: 700; color: var(--bf); line-height: 1.35; letter-spacing: .02em; }
+.pull-quote cite { display: block; font-family: 'Geologica', sans-serif; font-size: 0.72rem; color: var(--cw); font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; margin-top: 0.6rem; font-style: normal; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin: 2rem 0; }
+.two-col .img-placeholder { height: 200px; }
+
+.field-note { background: var(--light-cw); border-left: 3px solid var(--sc); padding: 0.9rem 1.2rem; margin: 1.5rem 0; border-radius: 0 6px 6px 0; }
+.field-note-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cw); font-weight: 600; margin-bottom: 0.35rem; }
+.field-note p { font-size: 0.85rem; line-height: 1.65; color: #3a2e1a; font-weight: 400; }
+
+.s-rule { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+.chapter-checklist { margin: 3rem 0 0; padding: 2rem 0 0; border-top: 1px solid var(--border); }
+.checklist-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ol); font-weight: 600; margin-bottom: 1.25rem; }
+.checklist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 2rem; }
+.check-item { display: flex; align-items: center; gap: 0.75rem; font-size: 0.875rem; color: #2e2718; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+.check-box { width: 16px; height: 16px; border: 1.5px solid var(--border-med); border-radius: 3px; flex-shrink: 0; }
+
+.community-resources { margin-top: 3rem; padding-top: 2.5rem; border-top: 2px solid var(--border-med); }
+.cr-eyebrow { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; margin-bottom: 0.4rem; }
+.cr-title { font-family: 'Life Savers', cursive; font-size: 1.4rem; font-weight: 700; color: var(--bf); margin-bottom: 0.6rem; letter-spacing: .02em; }
+.cr-intro { font-size: 0.88rem; color: #4a3f2a; font-weight: 300; line-height: 1.7; margin-bottom: 1.75rem; max-width: 560px; }
+.resource-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.resource-item { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; transition: border-color 0.15s; }
+.resource-item:hover { border-color: var(--ol); }
+.resource-icon { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; background: var(--light-ol); }
+.resource-type { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--cw); margin-bottom: 0.2rem; }
+.resource-name { font-weight: 600; font-size: 0.88rem; color: var(--bf); margin-bottom: 0.2rem; line-height: 1.3; }
+.resource-source { font-size: 0.75rem; color: var(--ol); font-weight: 500; margin-bottom: 0.25rem; }
+.resource-desc { font-size: 0.8rem; color: #5a4e38; line-height: 1.55; font-weight: 300; }
+
+.chapter-nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0 4rem; border-top: 1px solid var(--border); margin-top: 2.5rem; }
+.nav-link { text-decoration: none; }
+.nav-link.prev { opacity: 0.5; }
+.nav-dir { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ol); font-weight: 600; margin-bottom: 0.3rem; }
+.nav-title { font-family: 'Life Savers', cursive; font-size: 1rem; font-weight: 700; color: var(--bf); letter-spacing: .02em; }
+.nav-btn { background: var(--bf); color: #fff; border: none; border-radius: 6px; padding: 0.65rem 1.4rem; font-family: 'Geologica', sans-serif; font-size: 0.82rem; font-weight: 500; cursor: pointer; letter-spacing: 0.03em; text-decoration: none; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<header class="sc-header">
+  <div class="sc-header-in">
+    <a class="sc-logo" href="../index.html"><img src="../assets/img/logo-primary.png" alt="Sprout Chaser home"></a>
+    <nav class="sc-menu" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../playbook/index.html" aria-current="page">The Gardener’s Playbook</a>
+      <a href="../plants/index.html">Plant Profiles</a>
+      <a href="../planner/index.html">Planner</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../index.html#about">About</a>
+      <a class="sc-btn" href="../playbook/chapter-01.html">Start Growing →</a>
+    </nav>
+  </div>
+  <div class="sc-progress" aria-hidden="true"><span style="width:76.5%"></span></div>
+</header>
+
+<div class="guide-layout"><aside class="guide-toc" aria-label="Playbook chapters"><details open id="toc"><summary>The Gardener’s Playbook</summary><a class="toc-cover" href="index.html">← Playbook home</a><div class="toc-part"><p class="toc-part-name">Part 1 · Plan</p><ol><li><a href="chapter-01.html"><span>01</span>Choosing Your Location</a></li><li><a href="chapter-02.html"><span>02</span>Sizing Your Garden</a></li><li><a href="chapter-03.html"><span>03</span>Selecting What to Grow</a></li><li><a href="chapter-04.html"><span>04</span>Planning and Planting Strategy</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 2 · Prepare</p><ol><li><a href="chapter-05.html"><span>05</span>Soil</a></li><li><a href="chapter-06.html"><span>06</span>Preparing the Area</a></li><li><a href="chapter-07.html"><span>07</span>Pest-Proofing Before You Plant</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 3 · Plant</p><ol><li><a href="chapter-08.html"><span>08</span>Seeds</a></li><li><a href="chapter-09.html"><span>09</span>Starting Seeds Indoors</a></li><li><a href="chapter-10.html"><span>10</span>Direct Sowing and Transplanting</a></li><li><a href="chapter-11.html"><span>11</span>Watering</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 4 · Tend</p><ol><li><a href="chapter-12.html"><span>12</span>Maintenance and Pest Management</a></li><li><a href="chapter-13.html" aria-current="page"><span>13</span>Disease Management</a></li><li><a href="chapter-14.html"><span>14</span>Supporting Your Plants</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 5 · Harvest and Renew</p><ol><li><a href="chapter-15.html"><span>15</span>Harvesting</a></li><li><a href="chapter-16.html"><span>16</span>Saving Seed and Prepping for Next Year</a></li><li><a href="chapter-17.html"><span>17</span>Working With Nature</a></li></ol></div></details></aside><main class="chapter-wrap">
+
+  <div class="opener">
+    <div class="opener-eyebrow">
+      <div class="eyebrow-rule"></div>
+      <span class="eyebrow-text">Chapter 13 · The Gardener’s Playbook</span><span class="part-tag">Part 4 · Tend</span>
+    </div>
+    <h1 class="chapter-title">Disease <span>Management</span></h1>
+    <div class="opener-deck">
+      <p class="deck-lead">
+        Most garden diseases are far easier to prevent than they are to treat. <strong>The decisions that protect your plants from disease are almost all made before any symptoms appear.</strong>
+      </p>
+      <div class="deck-right">
+        <p>This chapter covers how time in the garden supports early detection, how to handle diseased plant material, and how the practices covered in earlier chapters, spacing, watering, variety selection, and tool sanitation, connect directly to disease outcomes.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-content">
+
+    <div class="section-head">
+      <span class="section-num-label">01</span>
+      <h2>Spend time in the garden</h2>
+    </div>
+
+    <p class="prose">The most reliable disease detection tool you have is your own presence. A gardener who walks through the beds daily will notice changes that someone checking in once a week will miss entirely. Leaves beginning to yellow, spots appearing on lower foliage, fruit showing soft patches at the stem end. These are all early signals that are manageable when caught promptly and significantly harder to address once they have spread.</p>
+    <p class="prose">Watering time is a natural opportunity for this kind of close observation. Moving slowly from plant to plant, looking at both upper and lower leaf surfaces, means you are covering the garden in a way that turns a routine task into a monitoring session without adding any extra time to your day.</p>
+
+    <div class="pb-trio">
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-19a.jpg" alt="A leaf with brown spots ringed in yellow" loading="lazy" style="height: 230px;">
+        <p class="pb-label">Leaf spots with yellow halos</p>
+        <figcaption>Photo by <a href="https://www.pexels.com/photo/a-close-up-of-a-leaf-with-brown-spots-28166522/">Patrick (@jaralol)</a> on Pexels</figcaption>
+      </figure>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-19b.jpg" alt="A tomato leaflet with yellow mottling" loading="lazy" style="height: 230px;">
+        <p class="pb-label">Yellow mottling on a tomato leaflet from pepino mosaic virus</p>
+        <figcaption>Photo by Peggy Greb, <a href="https://www.ars.usda.gov/oc/images/photos/sep08/d1223-1/">USDA Agricultural Research Service</a></figcaption>
+      </figure>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-19c.jpg" alt="Tomatoes and leaves damaged by late blight" loading="lazy" style="height: 230px;">
+        <p class="pb-label">Late blight on tomatoes</p>
+        <figcaption>Photo by <a href="https://pixabay.com/photos/tomato-blight-disease-garden-608290/">Dustytoes</a> on Pixabay</figcaption>
+      </figure>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">02</span>
+      <h2>Remove diseased material promptly</h2>
+    </div>
+
+    <p class="prose">When you find a leaf or stem showing signs of disease, remove it immediately. Do not leave it on the plant hoping it will stabilize on its own. Fungal and bacterial diseases spread through spores and moisture contact, and a single infected leaf left in place can become the source of a much larger problem within a few days of wet or humid weather.</p>
+
+    <p class="prose">Where you put the removed material also matters. Diseased plant parts should not go into a home compost pile unless you can be confident the pile is reaching high enough temperatures to kill pathogens, which most backyard compost systems do not reliably do. The safer choice is to bag diseased material and put it in the trash. Keeping it off the property removes it as a reinfection source.</p>
+
+    <div class="field-note">
+      <div class="field-note-label">On late blight specifically</div>
+      <p>Late blight on tomatoes and potatoes, caused by a fungus-like water mold, is one of the more aggressive diseases a home gardener is likely to encounter. Plant parts infected with late blight should always be bagged and removed from the property rather than composted. The pathogen can overwinter in infected potato tubers left in the soil, compost, or cull piles and reinfect the following season.</p>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">03</span>
+      <h2>Sterilize your pruners between plants</h2>
+    </div>
+
+    <p class="prose">A pair of pruners that just removed a diseased leaf from one tomato plant will carry that pathogen to the next plant if used without being sterilized in between. Isopropyl alcohol applied to the blades between cuts is all that is required. It takes a few seconds and prevents the kind of cross-contamination that can spread a localized problem across an entire row of plants in a single pruning session.</p>
+
+    <p class="prose">The same principle applies to any other tools that contact plant tissue: harvest knives, scissors used for tying, trellis clips. If disease has been identified in the garden, treat any tool that touches plants as a potential vector until the issue is contained.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">04</span>
+      <h2>How earlier decisions connect to disease outcomes</h2>
+    </div>
+
+    <p class="prose">Disease management does not start when symptoms appear. It starts much earlier, in the decisions covered across the previous chapters of this playbook.</p>
+
+    <p class="prose"><strong>Spacing.</strong> Plants growing too close together restrict airflow through the canopy. Foliage that stays wet after rain or morning dew creates exactly the conditions fungal diseases need to establish. Proper spacing, the kind the square foot method builds in, gives each plant room for leaves to dry out quickly and reduces that window of vulnerability.</p>
+
+    <p class="prose"><strong>Watering.</strong> Overhead watering deposits moisture on leaf surfaces and significantly increases the likelihood of fungal problems, particularly on tomatoes and peppers. Directing water at the base of the plant and keeping foliage dry throughout the season is one of the most effective disease prevention practices available.</p>
+
+    <p class="prose"><strong>Variety selection.</strong> Growing disease-resistant varieties is especially valuable in regions where specific diseases appear reliably every season. If late blight has been a problem in your area, choosing a tomato variety with documented resistance to it takes the pressure off and reduces how much active management is required during the growing season.</p>
+
+    <p class="prose"><strong>Garden tidiness.</strong> Diseased debris left in the bed over the winter becomes a source of pathogen inoculum for the following season. Clearing beds at the end of the season, removing infected plant material, and starting fresh with clean soil gives the next season a significantly lower disease baseline to work from.</p>
+
+    <div class="pull-quote">
+      <p>"The soil is the great connector of lives, the source and destination of all."</p>
+      <cite>Wendell Berry, The Unsettling of America, 1977</cite>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">05</span>
+      <h2>Crop rotation</h2>
+    </div>
+
+    <p class="prose">Many soil-borne pathogens are host-specific. A pathogen that builds up on tomatoes will often not affect beans planted in the same bed the following year. Rotating where plant families grow across seasons reduces the buildup of those pathogens in any one area of the garden over time.</p>
+
+    <p class="prose">A general guideline is to avoid planting the same crop family in the same location for two to four years. Tomatoes, peppers, and eggplant are all in the same family and should rotate together as a group. Brassicas, which include cabbage, broccoli, kale, and cauliflower, form another group. Cucurbits, covering cucumbers, squash, and melons, form a third. Rotating these groups across your available bed space each season interrupts the disease cycle at the soil level without requiring any additional inputs.</p>
+
+    <!-- CHECKLIST -->
+    <div class="chapter-checklist">
+      <div class="checklist-label">Chapter 13 disease management checklist</div>
+      <div class="checklist-grid">
+        <div class="check-item"><div class="check-box"></div>Daily garden walks scheduled as part of regular routine</div>
+        <div class="check-item"><div class="check-box"></div>Upper and lower leaf surfaces checked during each visit</div>
+        <div class="check-item"><div class="check-box"></div>Diseased leaves and stems removed immediately on discovery</div>
+        <div class="check-item"><div class="check-box"></div>Diseased material bagged and removed from the property</div>
+        <div class="check-item"><div class="check-box"></div>Pruners sterilized with isopropyl alcohol between plants</div>
+        <div class="check-item"><div class="check-box"></div>Plants spaced adequately for airflow through the canopy</div>
+        <div class="check-item"><div class="check-box"></div>Water directed at base of plants, not foliage</div>
+        <div class="check-item"><div class="check-box"></div>Disease-resistant varieties selected for recurring problem crops</div>
+        <div class="check-item"><div class="check-box"></div>Beds cleared of plant debris at end of each season</div>
+        <div class="check-item"><div class="check-box"></div>Crop rotation plan in place across plant families</div>
+      </div>
+    </div>
+
+    <!-- COMMUNITY RESOURCES -->
+    <div class="community-resources">
+      <div class="cr-eyebrow">Further reading</div>
+      <div class="cr-title">Community Resources</div>
+      <p class="cr-intro">Verified resources on identifying and managing common vegetable diseases, prevention strategies, and crop rotation for home food gardens.</p>
+
+      <div class="resource-list">
+
+        <a class="resource-item" href="https://extension.umn.edu/planting-and-growing-guides/managing-plant-diseases-home-garden" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-olive-leaf.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Managing Plant Diseases in the Home Garden</div>
+            <div class="resource-source">University of Minnesota Extension</div>
+            <div class="resource-desc">A practical resource covering the full disease management cycle: variety selection, tool sanitation, proper spacing, mulching, monitoring, removing infected material, and crop rotation by plant family. Includes illustrated family groupings for rotation planning.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.umn.edu/how/preventing-plant-diseases-garden" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Preventing Plant Diseases in the Garden</div>
+            <div class="resource-source">University of Minnesota Extension</div>
+            <div class="resource-desc">An illustrated walkthrough of disease prevention practices including clean seed selection, drip irrigation, mulching, crop rotation, tool sanitation, and proper plant removal. Covers each practice with clear illustrations showing what good and poor habits look like in practice.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.umd.edu/resource/fungal-and-bacterial-diseases-vegetables" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Fungal and Bacterial Diseases of Vegetables</div>
+            <div class="resource-source">University of Maryland Extension</div>
+            <div class="resource-desc">A detailed breakdown of how fungal and bacterial diseases appear, spread, and are managed in home vegetable gardens. Covers early blight, bacterial wilt, soft rots, and a twelve-point prevention checklist applicable to any vegetable garden.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://www.canr.msu.edu/news/disease_management_tactics_for_vegetables_webinar" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-olive-leaf.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Disease Management Tactics for Vegetables</div>
+            <div class="resource-source">Michigan State University Extension</div>
+            <div class="resource-desc">Covers the core principles of vegetable disease management including avoidance, exclusion, host resistance, scouting, pathogen identification, and sanitation. A thorough reference for understanding how different tactics connect into a complete disease management strategy.</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- CHAPTER NAV -->
+    <div class="chapter-nav">
+      <a href="chapter-12.html" class="nav-link prev">
+        <div class="nav-dir">← Previous</div>
+        <div class="nav-title">12 · Maintenance and Pest Management</div>
+      </a>
+      <a href="chapter-14.html" class="nav-btn">Next: Supporting Your Plants →</a>
+    </div>
+
+  </div>
+</main>
+</div>
+<footer class="sc-footer">
+  <div class="sc-footer-in">
+    <div>
+      <h4>Sprout Chaser</h4>
+      <p>Food sovereignty through education, homesteading resources and seasonal seedlings. Take control of what you eat and where it comes from.</p>
+    </div>
+    <div>
+      <h4>The Gardener’s Playbook</h4>
+      <ul><li><a href="../playbook/chapter-01.html">Part 1 · Plan</a></li><li><a href="../playbook/chapter-05.html">Part 2 · Prepare</a></li><li><a href="../playbook/chapter-08.html">Part 3 · Plant</a></li><li><a href="../playbook/chapter-12.html">Part 4 · Tend</a></li><li><a href="../playbook/chapter-15.html">Part 5 · Harvest and Renew</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../playbook/index.html">Playbook home</a></li>
+        <li><a href="../playbook/index.html#contents">All chapters</a></li>
+        <li><a href="../plants/index.html">All plant profiles</a></li>
+        <li><a href="../planner/index.html">The Garden Heaux Planner</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+        <li><a href="../index.html#about">About Sprout Chaser</a></li>
+      </ul>
+    </div>
+    <div class="sc-footer-base">
+      <span>Sprout Chaser is part of The Coterie Nexus.</span>
+      <span>Grown in Long Beach, California.</span>
+    </div>
+  </div>
+</footer>
+<script>{const d=document.getElementById("toc");if(d&&matchMedia("(max-width:1020px)").matches)d.open=false;}</script>
+
+
+</body>
+</html>

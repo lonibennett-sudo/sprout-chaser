@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 11: Watering — The Gardener’s Playbook | Sprout Chaser</title>
+<meta name="claude:search" content="Chapter 11 of the Sprout Chaser Gardener’s Playbook, Watering. A wide reading page with a chapter sidebar, checklist, trusted resources and previous and next chapter links.">
+<style>
+:root {
+  --bf: #283618;
+  --ol: #606C38;
+  --cw: #BC6C25;
+  --sc: #DDA15E;
+  --pb: #171009;
+  --cream: #FAF6EE;
+  --warm: #F5EFE3;
+  --light-ol: #EDF0E4;
+  --light-cw: #FDF3E7;
+  --border: rgba(40,54,24,0.13);
+  --border-med: rgba(40,54,24,0.22);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--cream); font-family: 'Geologica', sans-serif; color: var(--pb); }
+
+.site-nav { background: var(--cream); border-bottom: 1px solid var(--border); padding: 0 2.5rem; position: sticky; top: 0; z-index: 50; }
+.nav-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 48px; }
+.nav-brand { font-family: 'Life Savers', cursive; font-weight: 800; font-size: 1rem; color: var(--bf); text-decoration: none; letter-spacing: .02em; }
+.nav-right { display: flex; align-items: center; gap: 1.5rem; }
+.nav-chapter { font-size: 0.72rem; color: var(--ol); font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
+.nav-progress { display: flex; gap: 3px; }
+.prog-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border-med); }
+.prog-dot.done { background: var(--bf); }
+.prog-dot.active { background: var(--ol); }
+
+.chapter-wrap { max-width: 780px; margin: 0 auto; padding: 0 2.5rem; }
+.opener { padding: 4rem 0 0; border-bottom: 1px solid var(--border); margin-bottom: 3.5rem; }
+.opener-eyebrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+.eyebrow-rule { width: 32px; height: 2px; background: var(--cw); }
+.eyebrow-text { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cw); font-weight: 600; }
+.chapter-title { font-family: 'Life Savers', cursive; font-size: clamp(3rem, 8vw, 4.5rem); font-weight: 800; color: var(--bf); line-height: 1.0; margin-bottom: 2rem; letter-spacing: .02em; }
+.chapter-title span { color: var(--ol); }
+.opener-deck { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding-bottom: 3rem; align-items: start; }
+.deck-lead { font-size: 1.15rem; line-height: 1.65; color: var(--bf); font-weight: 400; }
+.deck-lead strong { font-weight: 600; }
+.deck-right p { font-size: 0.9rem; line-height: 1.75; color: #4a3f2a; font-weight: 300; }
+
+.img-placeholder { background: var(--light-ol); border: 1px dashed var(--border-med); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; color: var(--ol); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+
+.body-content { padding-bottom: 3rem; }
+.section-head { display: flex; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; margin-top: 3rem; }
+.section-head:first-child { margin-top: 0; }
+.section-num-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; white-space: nowrap; padding-top: 0.3rem; }
+.section-head h2 { font-family: 'Life Savers', cursive; font-size: 1.6rem; font-weight: 700; color: var(--bf); line-height: 1.15; letter-spacing: .02em; }
+
+.prose { font-size: 0.95rem; line-height: 1.85; color: #2e2718; font-weight: 300; margin-bottom: 1.1rem; }
+.prose strong { color: var(--bf); font-weight: 600; }
+.prose em { color: var(--ol); font-style: italic; }
+
+.pull-quote { border-left: 3px solid var(--cw); margin: 2rem 0; padding: 0.5rem 0 0.5rem 1.75rem; }
+.pull-quote p { font-family: 'Life Savers', cursive; font-size: 1.35rem; font-weight: 700; color: var(--bf); line-height: 1.35; letter-spacing: .02em; }
+.pull-quote cite { display: block; font-family: 'Geologica', sans-serif; font-size: 0.72rem; color: var(--cw); font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; margin-top: 0.6rem; font-style: normal; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin: 2rem 0; }
+.two-col .img-placeholder { height: 200px; }
+
+.field-note { background: var(--light-cw); border-left: 3px solid var(--sc); padding: 0.9rem 1.2rem; margin: 1.5rem 0; border-radius: 0 6px 6px 0; }
+.field-note-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cw); font-weight: 600; margin-bottom: 0.35rem; }
+.field-note p { font-size: 0.85rem; line-height: 1.65; color: #3a2e1a; font-weight: 400; }
+
+.s-rule { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+.chapter-checklist { margin: 3rem 0 0; padding: 2rem 0 0; border-top: 1px solid var(--border); }
+.checklist-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ol); font-weight: 600; margin-bottom: 1.25rem; }
+.checklist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 2rem; }
+.check-item { display: flex; align-items: center; gap: 0.75rem; font-size: 0.875rem; color: #2e2718; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+.check-box { width: 16px; height: 16px; border: 1.5px solid var(--border-med); border-radius: 3px; flex-shrink: 0; }
+
+.community-resources { margin-top: 3rem; padding-top: 2.5rem; border-top: 2px solid var(--border-med); }
+.cr-eyebrow { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; margin-bottom: 0.4rem; }
+.cr-title { font-family: 'Life Savers', cursive; font-size: 1.4rem; font-weight: 700; color: var(--bf); margin-bottom: 0.6rem; letter-spacing: .02em; }
+.cr-intro { font-size: 0.88rem; color: #4a3f2a; font-weight: 300; line-height: 1.7; margin-bottom: 1.75rem; max-width: 560px; }
+.resource-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.resource-item { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; transition: border-color 0.15s; }
+.resource-item:hover { border-color: var(--ol); }
+.resource-icon { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+.resource-icon.yt { background: #FFF0F0; }
+.resource-icon.blog { background: var(--light-ol); }
+.resource-type { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--cw); margin-bottom: 0.2rem; }
+.resource-name { font-weight: 600; font-size: 0.88rem; color: var(--bf); margin-bottom: 0.2rem; line-height: 1.3; }
+.resource-source { font-size: 0.75rem; color: var(--ol); font-weight: 500; margin-bottom: 0.25rem; }
+.resource-desc { font-size: 0.8rem; color: #5a4e38; line-height: 1.55; font-weight: 300; }
+
+.chapter-nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0 4rem; border-top: 1px solid var(--border); margin-top: 2.5rem; }
+.nav-link { text-decoration: none; }
+.nav-link.prev { opacity: 0.5; }
+.nav-dir { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ol); font-weight: 600; margin-bottom: 0.3rem; }
+.nav-title { font-family: 'Life Savers', cursive; font-size: 1rem; font-weight: 700; color: var(--bf); letter-spacing: .02em; }
+.nav-btn { background: var(--bf); color: #fff; border: none; border-radius: 6px; padding: 0.65rem 1.4rem; font-family: 'Geologica', sans-serif; font-size: 0.82rem; font-weight: 500; cursor: pointer; letter-spacing: 0.03em; text-decoration: none; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<header class="sc-header">
+  <div class="sc-header-in">
+    <a class="sc-logo" href="../index.html"><img src="../assets/img/logo-primary.png" alt="Sprout Chaser home"></a>
+    <nav class="sc-menu" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../playbook/index.html" aria-current="page">The Gardener’s Playbook</a>
+      <a href="../plants/index.html">Plant Profiles</a>
+      <a href="../planner/index.html">Planner</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../index.html#about">About</a>
+      <a class="sc-btn" href="../playbook/chapter-01.html">Start Growing →</a>
+    </nav>
+  </div>
+  <div class="sc-progress" aria-hidden="true"><span style="width:64.7%"></span></div>
+</header>
+
+<div class="guide-layout"><aside class="guide-toc" aria-label="Playbook chapters"><details open id="toc"><summary>The Gardener’s Playbook</summary><a class="toc-cover" href="index.html">← Playbook home</a><div class="toc-part"><p class="toc-part-name">Part 1 · Plan</p><ol><li><a href="chapter-01.html"><span>01</span>Choosing Your Location</a></li><li><a href="chapter-02.html"><span>02</span>Sizing Your Garden</a></li><li><a href="chapter-03.html"><span>03</span>Selecting What to Grow</a></li><li><a href="chapter-04.html"><span>04</span>Planning and Planting Strategy</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 2 · Prepare</p><ol><li><a href="chapter-05.html"><span>05</span>Soil</a></li><li><a href="chapter-06.html"><span>06</span>Preparing the Area</a></li><li><a href="chapter-07.html"><span>07</span>Pest-Proofing Before You Plant</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 3 · Plant</p><ol><li><a href="chapter-08.html"><span>08</span>Seeds</a></li><li><a href="chapter-09.html"><span>09</span>Starting Seeds Indoors</a></li><li><a href="chapter-10.html"><span>10</span>Direct Sowing and Transplanting</a></li><li><a href="chapter-11.html" aria-current="page"><span>11</span>Watering</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 4 · Tend</p><ol><li><a href="chapter-12.html"><span>12</span>Maintenance and Pest Management</a></li><li><a href="chapter-13.html"><span>13</span>Disease Management</a></li><li><a href="chapter-14.html"><span>14</span>Supporting Your Plants</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 5 · Harvest and Renew</p><ol><li><a href="chapter-15.html"><span>15</span>Harvesting</a></li><li><a href="chapter-16.html"><span>16</span>Saving Seed and Prepping for Next Year</a></li><li><a href="chapter-17.html"><span>17</span>Working With Nature</a></li></ol></div></details></aside><main class="chapter-wrap">
+
+  <div class="opener">
+    <div class="opener-eyebrow">
+      <div class="eyebrow-rule"></div>
+      <span class="eyebrow-text">Chapter 11 · The Gardener’s Playbook</span><span class="part-tag">Part 3 · Plant</span>
+    </div>
+    <h1 class="chapter-title"><span>Watering</span></h1>
+    <div class="opener-deck">
+      <p class="deck-lead">
+        Watering is the garden task that gets done most often, which makes it the one where small habits have the biggest cumulative effect. <strong>How you water matters as much as how often you water.</strong>
+      </p>
+      <div class="deck-right">
+        <p>This chapter covers deep versus shallow watering, timing, the connection between watering practices and plant disease, blossom end rot, drip irrigation versus hand watering, and what container plants specifically require. These are not complicated ideas, but they are ones most gardeners learn the hard way.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-content">
+
+    <div class="section-head">
+      <span class="section-num-label">01</span>
+      <h2>Deep and infrequent beats shallow and frequent</h2>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p class="prose">Watering a little every day trains roots to stay near the soil surface where the moisture is. Those shallow roots dry out quickly in heat, make the plant more vulnerable to drought stress, and produce less stable growth overall.</p>
+        <p class="prose">Watering deeply and less often, thoroughly soaking the root zone and then letting the soil partially dry before watering again, encourages roots to follow moisture downward. Deeper roots access more stable soil moisture, tolerate heat better, and support healthier, more productive plants through the growing season.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-16.jpg" alt="A hose watering a young plant at its base" loading="lazy" style="height: 200px;">
+        <figcaption>Photo by <a href="https://www.pexels.com/photo/close-up-photo-of-hose-watering-a-plant-4207906/">Kaboompics (Karola G)</a> on Pexels</figcaption>
+      </figure>
+    </div>
+
+    <p class="prose">A useful check is the finger test: push a finger an inch or two into the soil near the base of a plant. If it feels dry at that depth, water. If there is still moisture present, wait. This takes about three seconds and is more reliable than any fixed schedule.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">02</span>
+      <h2>When to water</h2>
+    </div>
+
+    <p class="prose">Morning is the best time to water a vegetable garden. The plants go into the heat of the day fully hydrated, soil temperature is at its lowest, and any moisture that lands on foliage has time to dry before evening. That combination reduces stress on the plant and reduces the conditions that encourage fungal disease.</p>
+
+    <p class="prose">Evening watering is the second choice. The temperatures are lower and evaporation is reduced, so water reaches the root zone more efficiently. The downside is that foliage and soil surfaces stay wet overnight, which can encourage fungal problems over time. If you water in the evening, aim for the base of the plant and keep water off the leaves.</p>
+
+    <p class="prose">Watering in the middle of a hot day is the least efficient option since much of the water evaporates before the plant can use it. It will not harm the plants, but it wastes water. If plants are visibly wilting in extreme midday heat, watering them is the right call regardless of timing.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">03</span>
+      <h2>Never water overhead</h2>
+    </div>
+
+    <p class="prose">Overhead watering, whether from a sprinkler or a hose held above the plant, gets water on the foliage. Wet leaves create ideal conditions for fungal disease, which is one of the most common and damaging problems in vegetable gardens, particularly for tomatoes and peppers.</p>
+
+    <p class="prose">Always water at the base of the plant, directed at the soil and root zone. This applies whether you are hand watering or using an irrigation system. Keeping foliage dry throughout the season is a meaningful disease prevention practice, not a detail.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">04</span>
+      <h2>Blossom end rot and what actually causes it</h2>
+    </div>
+
+    <p class="prose">Blossom end rot is a common problem in tomatoes, peppers, and squash where the bottom of the fruit turns dark and rots while the plant otherwise looks healthy. It is caused by a lack of calcium in the developing fruit, which leads some gardeners to add Epsom salt as a remedy. Epsom salt is magnesium sulfate, contains no calcium, and can make the problem worse.</p>
+
+    <p class="prose">The usual reason the fruit runs short of calcium is inconsistent watering. When soil moisture swings between very wet and very dry, calcium uptake by the plant is disrupted even when calcium is present in the soil. The fix is not adding a mineral supplement. It is bringing moisture levels to a more consistent state, which almost always means adding mulch, watering more deeply, and watering before the soil gets completely dry.</p>
+
+    <div class="field-note">
+      <div class="field-note-label">On mulch and moisture consistency</div>
+      <p>A two to three inch layer of mulch around plants significantly reduces how quickly soil dries out between waterings. This one change can resolve blossom end rot in many situations without any other intervention. The mulch moderates soil temperature and slows evaporation, which keeps moisture levels more stable over time.</p>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">05</span>
+      <h2>Drip irrigation versus hand watering</h2>
+    </div>
+
+    <p class="prose">Drip irrigation delivers water directly to the root zone at a slow, controlled rate. It uses less water than other methods, keeps foliage dry, and can be automated so the garden gets watered consistently even when you are not there. For a garden of any significant size, drip irrigation is worth the setup time and modest cost.</p>
+
+    <p class="prose">Hand watering is a reasonable alternative, particularly for smaller gardens and container setups. It requires more time and attention but gives you a reason to move slowly through the garden and notice what is happening at close range. Pest problems, disease signs, and fruit ready to harvest are often spotted during a watering session in ways they would not be from a distance.</p>
+
+    <p class="prose">Whatever method you use, the goal is the same: water gets to the root zone, not the leaves, and the soil gets thoroughly wet rather than just the surface layer.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">06</span>
+      <h2>Watering containers</h2>
+    </div>
+
+    <p class="prose">Container plants dry out faster than in-ground beds. The soil volume is smaller, the container walls are exposed to air on multiple sides, and there is no surrounding ground moisture to draw on. In hot weather, containers may need water every day or every other day depending on the size of the container and the plant growing in it.</p>
+
+    <p class="prose">The most reliable way to know when a container needs water is to pick it up. A freshly watered container has a noticeably different weight than one that has dried out. Learning that weight difference for each of your containers is more useful than any fixed schedule. When the container feels significantly lighter than it did after the last watering, it is time to water again.</p>
+
+
+    <p class="prose">When you do water a container, water until it flows freely from the drainage holes at the bottom. This ensures the entire soil column gets wet rather than just the top few inches, and it flushes any salt buildup that accumulates over time from fertilizers and tap water. A light watering that only wets the top of the container leaves the lower root zone dry and encourages the shallow rooting pattern that makes plants more vulnerable to stress.</p>
+
+    <!-- CHECKLIST -->
+    <div class="chapter-checklist">
+      <div class="checklist-label">Chapter 11 watering checklist</div>
+      <div class="checklist-grid">
+        <div class="check-item"><div class="check-box"></div>Watering deeply and infrequently rather than daily surface watering</div>
+        <div class="check-item"><div class="check-box"></div>Finger test used to determine when to water</div>
+        <div class="check-item"><div class="check-box"></div>Morning is the default watering time</div>
+        <div class="check-item"><div class="check-box"></div>Water directed at base of plant, not foliage</div>
+        <div class="check-item"><div class="check-box"></div>Overhead watering avoided</div>
+        <div class="check-item"><div class="check-box"></div>Mulch applied to maintain consistent soil moisture</div>
+        <div class="check-item"><div class="check-box"></div>Blossom end rot addressed through consistent watering, not calcium supplements</div>
+        <div class="check-item"><div class="check-box"></div>Drip irrigation considered for beds of any significant size</div>
+        <div class="check-item"><div class="check-box"></div>Containers watered until water drains from the bottom</div>
+        <div class="check-item"><div class="check-box"></div>Container weight used to gauge when watering is needed</div>
+      </div>
+    </div>
+
+    <!-- COMMUNITY RESOURCES -->
+    <div class="community-resources">
+      <div class="cr-eyebrow">Further reading</div>
+      <div class="cr-title">Community Resources</div>
+      <p class="cr-intro">Verified resources on garden watering practices, blossom end rot, and drip irrigation setup for home food gardens.</p>
+
+      <div class="resource-list">
+
+        <a class="resource-item" href="https://yardandgarden.extension.iastate.edu/how-to/watering-home-vegetable-garden" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Watering the Home Vegetable Garden</div>
+            <div class="resource-source">Iowa State University Extension</div>
+            <div class="resource-desc">A thorough resource covering how much water vegetables need, when to apply it, how deep to water, and how different irrigation methods compare. Includes a breakdown of common water stress symptoms by crop.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://www.canr.msu.edu/resources/smart_watering_in_the_vegetable_garden" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Smart Watering in the Vegetable Garden</div>
+            <div class="resource-source">Michigan State University Extension</div>
+            <div class="resource-desc">Covers watering frequency, the importance of consistent soil moisture for preventing blossom end rot, and a practical comparison of soaker hoses versus drip irrigation versus overhead watering.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/watering-the-vegetable-garden/" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-olive-leaf.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Watering the Vegetable Garden</div>
+            <div class="resource-source">University of Florida IFAS Extension</div>
+            <div class="resource-desc">A practical overview of watering methods for edible gardens, with guidance on reading plant signals, container watering, and why checking soil moisture matters more than following a fixed schedule.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://yardandgarden.extension.iastate.edu/how-to/using-drip-irrigation-garden" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Using Drip Irrigation in the Garden</div>
+            <div class="resource-source">Iowa State University Extension</div>
+            <div class="resource-desc">A step-by-step resource to planning and setting up a drip irrigation system for a home vegetable garden. Covers emitter spacing, flow rates, zone planning, and how to check that the system is watering to the right depth.</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- CHAPTER NAV -->
+    <div class="chapter-nav">
+      <a href="chapter-10.html" class="nav-link prev">
+        <div class="nav-dir">← Previous</div>
+        <div class="nav-title">10 · Direct Sowing and Transplanting</div>
+      </a>
+      <a href="chapter-12.html" class="nav-btn">Next: Maintenance and Pest Management →</a>
+    </div>
+
+  </div>
+</main>
+</div>
+<footer class="sc-footer">
+  <div class="sc-footer-in">
+    <div>
+      <h4>Sprout Chaser</h4>
+      <p>Food sovereignty through education, homesteading resources and seasonal seedlings. Take control of what you eat and where it comes from.</p>
+    </div>
+    <div>
+      <h4>The Gardener’s Playbook</h4>
+      <ul><li><a href="../playbook/chapter-01.html">Part 1 · Plan</a></li><li><a href="../playbook/chapter-05.html">Part 2 · Prepare</a></li><li><a href="../playbook/chapter-08.html">Part 3 · Plant</a></li><li><a href="../playbook/chapter-12.html">Part 4 · Tend</a></li><li><a href="../playbook/chapter-15.html">Part 5 · Harvest and Renew</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../playbook/index.html">Playbook home</a></li>
+        <li><a href="../playbook/index.html#contents">All chapters</a></li>
+        <li><a href="../plants/index.html">All plant profiles</a></li>
+        <li><a href="../planner/index.html">The Garden Heaux Planner</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+        <li><a href="../index.html#about">About Sprout Chaser</a></li>
+      </ul>
+    </div>
+    <div class="sc-footer-base">
+      <span>Sprout Chaser is part of The Coterie Nexus.</span>
+      <span>Grown in Long Beach, California.</span>
+    </div>
+  </div>
+</footer>
+<script>{const d=document.getElementById("toc");if(d&&matchMedia("(max-width:1020px)").matches)d.open=false;}</script>
+
+
+</body>
+</html>

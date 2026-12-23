@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 05: Soil — The Gardener’s Playbook | Sprout Chaser</title>
+<meta name="claude:search" content="Chapter 5 of the Sprout Chaser Gardener’s Playbook, Soil. A wide reading page with a chapter sidebar, checklist, trusted resources and previous and next chapter links.">
+<style>
+:root {
+  --bf: #283618;
+  --ol: #606C38;
+  --cw: #BC6C25;
+  --sc: #DDA15E;
+  --pb: #171009;
+  --cream: #FAF6EE;
+  --warm: #F5EFE3;
+  --light-ol: #EDF0E4;
+  --light-cw: #FDF3E7;
+  --border: rgba(40,54,24,0.13);
+  --border-med: rgba(40,54,24,0.22);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--cream);
+  font-family: 'Geologica', sans-serif;
+  color: var(--pb);
+}
+.site-nav {
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.nav-inner {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+}
+.nav-brand { font-family: 'Life Savers', cursive; font-weight: 800; font-size: 1rem; color: var(--bf); text-decoration: none; letter-spacing: .02em; }
+.nav-right { display: flex; align-items: center; gap: 1.5rem; }
+.nav-chapter { font-size: 0.72rem; color: var(--ol); font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
+.nav-progress { display: flex; gap: 3px; }
+.prog-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border-med); }
+.prog-dot.done { background: var(--bf); }
+.prog-dot.active { background: var(--ol); }
+
+.chapter-wrap { max-width: 780px; margin: 0 auto; padding: 0 2.5rem; }
+.opener { padding: 4rem 0 0; border-bottom: 1px solid var(--border); margin-bottom: 3.5rem; }
+.opener-eyebrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+.eyebrow-rule { width: 32px; height: 2px; background: var(--cw); }
+.eyebrow-text { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cw); font-weight: 600; }
+.chapter-title { font-family: 'Life Savers', cursive; font-size: clamp(3rem, 8vw, 4.5rem); font-weight: 800; color: var(--bf); line-height: 1.0; margin-bottom: 2rem; letter-spacing: .02em; }
+.chapter-title span { color: var(--ol); }
+.opener-deck { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding-bottom: 3rem; align-items: start; }
+.deck-lead { font-size: 1.15rem; line-height: 1.65; color: var(--bf); font-weight: 400; }
+.deck-lead strong { font-weight: 600; }
+.deck-right p { font-size: 0.9rem; line-height: 1.75; color: #4a3f2a; font-weight: 300; }
+
+.img-placeholder { background: var(--light-ol); border: 1px dashed var(--border-med); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; color: var(--ol); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+
+.body-content { padding-bottom: 3rem; }
+.section-head { display: flex; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; margin-top: 3rem; }
+.section-head:first-child { margin-top: 0; }
+.section-num-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; white-space: nowrap; padding-top: 0.3rem; }
+.section-head h2 { font-family: 'Life Savers', cursive; font-size: 1.6rem; font-weight: 700; color: var(--bf); line-height: 1.15; letter-spacing: .02em; }
+
+.prose { font-size: 0.95rem; line-height: 1.85; color: #2e2718; font-weight: 300; margin-bottom: 1.1rem; }
+.prose strong { color: var(--bf); font-weight: 600; }
+.prose em { color: var(--ol); font-style: italic; }
+
+.pull-quote { border-left: 3px solid var(--cw); margin: 2rem 0; padding: 0.5rem 0 0.5rem 1.75rem; }
+.pull-quote p { font-family: 'Life Savers', cursive; font-size: 1.35rem; font-weight: 700; color: var(--bf); line-height: 1.35; letter-spacing: .02em; }
+.pull-quote cite { display: block; font-family: 'Geologica', sans-serif; font-size: 0.72rem; color: var(--cw); font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; margin-top: 0.6rem; font-style: normal; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin: 2rem 0; }
+.two-col .img-placeholder { height: 200px; }
+
+.field-note { background: var(--light-cw); border-left: 3px solid var(--sc); padding: 0.9rem 1.2rem; margin: 1.5rem 0; border-radius: 0 6px 6px 0; }
+.field-note-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cw); font-weight: 600; margin-bottom: 0.35rem; }
+.field-note p { font-size: 0.85rem; line-height: 1.65; color: #3a2e1a; font-weight: 400; }
+
+.s-rule { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+.chapter-checklist { margin: 3rem 0 0; padding: 2rem 0 0; border-top: 1px solid var(--border); }
+.checklist-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ol); font-weight: 600; margin-bottom: 1.25rem; }
+.checklist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 2rem; }
+.check-item { display: flex; align-items: center; gap: 0.75rem; font-size: 0.875rem; color: #2e2718; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+.check-box { width: 16px; height: 16px; border: 1.5px solid var(--border-med); border-radius: 3px; flex-shrink: 0; }
+
+.community-resources { margin-top: 3rem; padding-top: 2.5rem; border-top: 2px solid var(--border-med); }
+.cr-eyebrow { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; margin-bottom: 0.4rem; }
+.cr-title { font-family: 'Life Savers', cursive; font-size: 1.4rem; font-weight: 700; color: var(--bf); margin-bottom: 0.6rem; letter-spacing: .02em; }
+.cr-intro { font-size: 0.88rem; color: #4a3f2a; font-weight: 300; line-height: 1.7; margin-bottom: 1.75rem; max-width: 560px; }
+.resource-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.resource-item { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; transition: border-color 0.15s; }
+.resource-item:hover { border-color: var(--ol); }
+.resource-icon { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+.resource-icon.yt { background: #FFF0F0; }
+.resource-icon.blog { background: var(--light-ol); }
+.resource-type { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--cw); margin-bottom: 0.2rem; }
+.resource-name { font-weight: 600; font-size: 0.88rem; color: var(--bf); margin-bottom: 0.2rem; line-height: 1.3; }
+.resource-source { font-size: 0.75rem; color: var(--ol); font-weight: 500; margin-bottom: 0.25rem; }
+.resource-desc { font-size: 0.8rem; color: #5a4e38; line-height: 1.55; font-weight: 300; }
+
+.chapter-nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0 4rem; border-top: 1px solid var(--border); margin-top: 2.5rem; }
+.nav-link { text-decoration: none; }
+.nav-link.prev { opacity: 0.5; }
+.nav-dir { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ol); font-weight: 600; margin-bottom: 0.3rem; }
+.nav-title { font-family: 'Life Savers', cursive; font-size: 1rem; font-weight: 700; color: var(--bf); letter-spacing: .02em; }
+.nav-btn { background: var(--bf); color: #fff; border: none; border-radius: 6px; padding: 0.65rem 1.4rem; font-family: 'Geologica', sans-serif; font-size: 0.82rem; font-weight: 500; cursor: pointer; letter-spacing: 0.03em; text-decoration: none; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<header class="sc-header">
+  <div class="sc-header-in">
+    <a class="sc-logo" href="../index.html"><img src="../assets/img/logo-primary.png" alt="Sprout Chaser home"></a>
+    <nav class="sc-menu" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../playbook/index.html" aria-current="page">The Gardener’s Playbook</a>
+      <a href="../plants/index.html">Plant Profiles</a>
+      <a href="../planner/index.html">Planner</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../index.html#about">About</a>
+      <a class="sc-btn" href="../playbook/chapter-01.html">Start Growing →</a>
+    </nav>
+  </div>
+  <div class="sc-progress" aria-hidden="true"><span style="width:29.4%"></span></div>
+</header>
+
+<div class="guide-layout"><aside class="guide-toc" aria-label="Playbook chapters"><details open id="toc"><summary>The Gardener’s Playbook</summary><a class="toc-cover" href="index.html">← Playbook home</a><div class="toc-part"><p class="toc-part-name">Part 1 · Plan</p><ol><li><a href="chapter-01.html"><span>01</span>Choosing Your Location</a></li><li><a href="chapter-02.html"><span>02</span>Sizing Your Garden</a></li><li><a href="chapter-03.html"><span>03</span>Selecting What to Grow</a></li><li><a href="chapter-04.html"><span>04</span>Planning and Planting Strategy</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 2 · Prepare</p><ol><li><a href="chapter-05.html" aria-current="page"><span>05</span>Soil</a></li><li><a href="chapter-06.html"><span>06</span>Preparing the Area</a></li><li><a href="chapter-07.html"><span>07</span>Pest-Proofing Before You Plant</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 3 · Plant</p><ol><li><a href="chapter-08.html"><span>08</span>Seeds</a></li><li><a href="chapter-09.html"><span>09</span>Starting Seeds Indoors</a></li><li><a href="chapter-10.html"><span>10</span>Direct Sowing and Transplanting</a></li><li><a href="chapter-11.html"><span>11</span>Watering</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 4 · Tend</p><ol><li><a href="chapter-12.html"><span>12</span>Maintenance and Pest Management</a></li><li><a href="chapter-13.html"><span>13</span>Disease Management</a></li><li><a href="chapter-14.html"><span>14</span>Supporting Your Plants</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 5 · Harvest and Renew</p><ol><li><a href="chapter-15.html"><span>15</span>Harvesting</a></li><li><a href="chapter-16.html"><span>16</span>Saving Seed and Prepping for Next Year</a></li><li><a href="chapter-17.html"><span>17</span>Working With Nature</a></li></ol></div></details></aside><main class="chapter-wrap">
+
+  <div class="opener">
+    <div class="opener-eyebrow">
+      <div class="eyebrow-rule"></div>
+      <span class="eyebrow-text">Chapter 05 · The Gardener’s Playbook</span><span class="part-tag">Part 2 · Prepare</span>
+    </div>
+    <h1 class="chapter-title">Soil</h1>
+    <div class="opener-deck">
+      <p class="deck-lead">
+        What is happening beneath the surface determines what is possible above it. <strong>Soil is not just a growing medium. It is a living system</strong>, and understanding a few things about how it works changes the way you approach every other decision in the garden.
+      </p>
+      <div class="deck-right">
+        <p>This chapter covers pH, organic matter, fertilizer, and what to do when the soil you have is not yet the soil you need. Whether you are working with native ground or building soil from scratch in a raised bed, these are the fundamentals that carry through everything else.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-content">
+
+    <div class="section-head">
+      <span class="section-num-label">01</span>
+      <h2>Understanding pH</h2>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p class="prose">Soil pH is a measure of how acidic or alkaline your soil is, on a scale from 0 to 14. Most vegetables grow well in soil that falls between 6.0 and 7.0, which is slightly acidic to neutral. Outside that range, plants struggle to absorb nutrients even when those nutrients are present.</p>
+        <p class="prose">A basic soil test kit, available at most garden centers, will tell you where your soil sits. It is a five-minute process and worth doing before you plant anything in native ground. For raised beds with purchased or homemade soil, pH tends to be more controllable from the start.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-08.jpg" alt="Gloved hands pouring a garden soil sample into a sample bag" loading="lazy" style="height: auto; aspect-ratio: 1022 / 575;">
+        <figcaption>Photo by <a href="https://www.flickr.com/photos/160831427@N06/52508784891/">USDA NRCS Montana</a> on Flickr</figcaption>
+      </figure>
+    </div>
+
+    <p class="prose">Some crops have specific pH preferences that fall outside the general range. Blueberries prefer acidic soil between about 4.5 and 5.5. Cabbages and other brassicas tolerate slightly alkaline conditions up to about 7.5. For most vegetable gardens growing a mixed range of crops, staying in that 6.0 to 7.0 window covers the majority of what you will want to grow.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">02</span>
+      <h2>Organic matter does more than you expect</h2>
+    </div>
+
+    <p class="prose">Regardless of what kind of soil you are starting with, adding organic matter improves it. Compost is the most accessible and practical form. A healthy soil contains at least 5% organic matter, and most garden soils are well below that threshold when you first start working with them.</p>
+
+    <p class="prose">Organic matter feeds soil biology, improves structure, helps with both drainage and moisture retention, and gradually builds the kind of soil that plants thrive in over multiple seasons. It is one of the safest inputs you can add, though very heavy yearly doses can build up more phosphorus than plants use.</p>
+
+
+    <p class="prose">If you are dealing with clay-heavy soil, organic matter is especially critical. Dense clay lacks the air pockets roots need to move through, drains poorly, and compacts easily. Working in compost, peat moss, or coco coir loosens the structure and gives roots somewhere to go.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">03</span>
+      <h2>Synthetic fertilizers and why to avoid them</h2>
+    </div>
+
+    <p class="prose">Synthetic fertilizers deliver nutrients quickly, which can look like a solution in the short term. The problem is what they leave out. They feed the plant but add no organic matter, which is what feeds soil microbes and beneficial bacteria, the living organisms that make nutrients available to plants naturally. Without regular organic matter, that biology declines and the soil becomes more dependent on inputs to perform, not less.</p>
+
+    <p class="prose">Organic fertilizers and compost work more slowly but in a direction that improves the soil rather than depleting it. Over multiple seasons, a garden fed with organic inputs builds capacity. A garden fed with synthetic fertilizers tends to stay dependent on them.</p>
+
+    <div class="field-note">
+      <div class="field-note-label">On nitrogen specifically</div>
+      <p>Too much nitrogen pushes a plant toward leaf production at the expense of fruit and flower production. A very green, lush plant that never sets fruit is often a nitrogen imbalance. Legumes like peas and beans fix their own nitrogen from the atmosphere through root nodules, so they rarely need any supplemental nitrogen at all. Adding it anyway works against the harvest you are trying to get.</p>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">04</span>
+      <h2>NPK basics</h2>
+    </div>
+
+    <p class="prose">Every fertilizer label shows three numbers representing nitrogen (N), phosphorus (P), and potassium (K). These are the three primary nutrients plants need. Nitrogen supports leaf and stem growth. Phosphorus supports root development and flowering. Potassium supports overall plant health and fruit quality.</p>
+
+    <p class="prose">Understanding what each does helps you read a label and choose something appropriate for what you are trying to accomplish. A high-nitrogen fertilizer applied to a fruiting crop like tomatoes late in the season will push more foliage and fewer tomatoes. A balanced or phosphorus-leaning amendment applied at the right time supports what the plant is actually trying to do.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">05</span>
+      <h2>Building your own soil versus buying bagged</h2>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p class="prose">Making your own soil mix for raised beds gives you control over what goes into it. A basic mix typically includes coco coir or peat moss as the base, compost for biology and nutrients, and perlite or vermiculite for drainage and aeration. From there, pH adjustments and specific amendments can be added depending on what you are growing.</p>
+        <p class="prose">The other advantage is cost. Buying compost in bulk and mixing your own soil is generally cheaper per cubic foot than purchasing bagged mixes, especially once you are filling more than one or two beds. Coco coir is also a more sustainable base than peat moss, which is a slow-renewing resource.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-09.jpg" alt="Hands holding a scoop of dark, crumbly compost" loading="lazy" style="height: 220px;">
+        <figcaption>Photo by <a href="https://www.pexels.com/photo/hands-holding-rich-organic-compost-in-garden-33995853/">Silva Montanis</a> on Pexels</figcaption>
+      </figure>
+    </div>
+
+    <p class="prose">Bagged soils are a reasonable option, particularly for a first garden. The main thing to watch for is filler content. Some bagged products are light on actual compost and heavy on bark, wood fiber, or other low-value materials. Reading the ingredient list and choosing a bag with a high compost percentage will give you noticeably better results than going with whatever is cheapest on the shelf.</p>
+
+    <!-- CHECKLIST -->
+    <div class="chapter-checklist">
+      <div class="checklist-label">Chapter 05 soil checklist</div>
+      <div class="checklist-grid">
+        <div class="check-item"><div class="check-box"></div>Soil pH tested if planting in native ground</div>
+        <div class="check-item"><div class="check-box"></div>pH target of 6.0 to 7.0 confirmed for main crops</div>
+        <div class="check-item"><div class="check-box"></div>Compost sourced and added to planting area</div>
+        <div class="check-item"><div class="check-box"></div>Synthetic fertilizers avoided</div>
+        <div class="check-item"><div class="check-box"></div>NPK ratios understood for any fertilizer being used</div>
+        <div class="check-item"><div class="check-box"></div>Clay soil amended with organic matter if needed</div>
+        <div class="check-item"><div class="check-box"></div>Raised bed soil mix planned or bagged soil selected</div>
+        <div class="check-item"><div class="check-box"></div>Bagged soil checked for compost content before buying</div>
+      </div>
+    </div>
+
+    <!-- COMMUNITY RESOURCES -->
+    <div class="community-resources">
+      <div class="cr-eyebrow">Further reading</div>
+      <div class="cr-title">Community Resources</div>
+      <p class="cr-intro">Resources on soil testing, building healthy soil biology, and understanding fertilizer for a home food garden.</p>
+
+      <div class="resource-list">
+
+        <a class="resource-item" href="https://extension.umd.edu/resource/soil-testing-and-soil-testing-labs" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Soil Testing and Soil Testing Labs</div>
+            <div class="resource-source">University of Maryland Extension</div>
+            <div class="resource-desc">A clear walkthrough of how to take a soil sample, what to test for, and how to read and act on the results. Covers pH, nutrient levels, and amendment recommendations for common vegetables.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://rodaleinstitute.org/why-organic/organic-farming-practices/soil-health/" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Soil Health and Why It Matters</div>
+            <div class="resource-source">Rodale Institute</div>
+            <div class="resource-desc">An accessible overview of soil biology, what makes soil healthy, and why organic matter is the most important input for long-term garden productivity.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://www.canr.msu.edu/resources/smart_fertilizer_use_a_vegetable_garden_begins_with_a_soil_management_plan" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-olive-leaf.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Smart Fertilizer Use: A Vegetable Garden Begins with a Soil Management Plan</div>
+            <div class="resource-source">Michigan State University Extension</div>
+            <div class="resource-desc">Covers soil testing, organic versus synthetic fertilizers, compost and cover crops, and how to build a soil management plan that improves the garden over multiple seasons.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.unh.edu/resource/preparing-vegetable-garden-site" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Preparing a Vegetable Garden Site</div>
+            <div class="resource-source">University of New Hampshire Extension</div>
+            <div class="resource-desc">Covers soil testing, pH adjustment, organic matter, and fertilization planning before the first planting season. A practical reference for building soil from the ground up.</div>
+          </div>
+        </a>
+
+        </div>
+    </div>
+
+    <!-- CHAPTER NAV -->
+    <div class="chapter-nav">
+      <a href="chapter-04.html" class="nav-link prev">
+        <div class="nav-dir">← Previous</div>
+        <div class="nav-title">04 · Planning and Planting Strategy</div>
+      </a>
+      <a href="chapter-06.html" class="nav-btn">Next: Preparing the Area →</a>
+    </div>
+
+  </div>
+</main>
+</div>
+<footer class="sc-footer">
+  <div class="sc-footer-in">
+    <div>
+      <h4>Sprout Chaser</h4>
+      <p>Food sovereignty through education, homesteading resources and seasonal seedlings. Take control of what you eat and where it comes from.</p>
+    </div>
+    <div>
+      <h4>The Gardener’s Playbook</h4>
+      <ul><li><a href="../playbook/chapter-01.html">Part 1 · Plan</a></li><li><a href="../playbook/chapter-05.html">Part 2 · Prepare</a></li><li><a href="../playbook/chapter-08.html">Part 3 · Plant</a></li><li><a href="../playbook/chapter-12.html">Part 4 · Tend</a></li><li><a href="../playbook/chapter-15.html">Part 5 · Harvest and Renew</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../playbook/index.html">Playbook home</a></li>
+        <li><a href="../playbook/index.html#contents">All chapters</a></li>
+        <li><a href="../plants/index.html">All plant profiles</a></li>
+        <li><a href="../planner/index.html">The Garden Heaux Planner</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+        <li><a href="../index.html#about">About Sprout Chaser</a></li>
+      </ul>
+    </div>
+    <div class="sc-footer-base">
+      <span>Sprout Chaser is part of The Coterie Nexus.</span>
+      <span>Grown in Long Beach, California.</span>
+    </div>
+  </div>
+</footer>
+<script>{const d=document.getElementById("toc");if(d&&matchMedia("(max-width:1020px)").matches)d.open=false;}</script>
+
+
+</body>
+</html>

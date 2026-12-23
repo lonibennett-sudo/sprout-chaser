@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 06: Preparing the Area — The Gardener’s Playbook | Sprout Chaser</title>
+<meta name="claude:search" content="Chapter 6 of the Sprout Chaser Gardener’s Playbook, Preparing the Area. A wide reading page with a chapter sidebar, checklist, trusted resources and previous and next chapter links.">
+<style>
+:root {
+  --bf: #283618;
+  --ol: #606C38;
+  --cw: #BC6C25;
+  --sc: #DDA15E;
+  --pb: #171009;
+  --cream: #FAF6EE;
+  --warm: #F5EFE3;
+  --light-ol: #EDF0E4;
+  --light-cw: #FDF3E7;
+  --border: rgba(40,54,24,0.13);
+  --border-med: rgba(40,54,24,0.22);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--cream); font-family: 'Geologica', sans-serif; color: var(--pb); }
+
+.site-nav { background: var(--cream); border-bottom: 1px solid var(--border); padding: 0 2.5rem; position: sticky; top: 0; z-index: 50; }
+.nav-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 48px; }
+.nav-brand { font-family: 'Life Savers', cursive; font-weight: 800; font-size: 1rem; color: var(--bf); text-decoration: none; letter-spacing: .02em; }
+.nav-right { display: flex; align-items: center; gap: 1.5rem; }
+.nav-chapter { font-size: 0.72rem; color: var(--ol); font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
+.nav-progress { display: flex; gap: 3px; }
+.prog-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border-med); }
+.prog-dot.done { background: var(--bf); }
+.prog-dot.active { background: var(--ol); }
+
+.chapter-wrap { max-width: 780px; margin: 0 auto; padding: 0 2.5rem; }
+.opener { padding: 4rem 0 0; border-bottom: 1px solid var(--border); margin-bottom: 3.5rem; }
+.opener-eyebrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+.eyebrow-rule { width: 32px; height: 2px; background: var(--cw); }
+.eyebrow-text { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cw); font-weight: 600; }
+.chapter-title { font-family: 'Life Savers', cursive; font-size: clamp(3rem, 8vw, 4.5rem); font-weight: 800; color: var(--bf); line-height: 1.0; margin-bottom: 2rem; letter-spacing: .02em; }
+.chapter-title span { color: var(--ol); }
+.opener-deck { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding-bottom: 3rem; align-items: start; }
+.deck-lead { font-size: 1.15rem; line-height: 1.65; color: var(--bf); font-weight: 400; }
+.deck-lead strong { font-weight: 600; }
+.deck-right p { font-size: 0.9rem; line-height: 1.75; color: #4a3f2a; font-weight: 300; }
+
+.img-placeholder { background: var(--light-ol); border: 1px dashed var(--border-med); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; color: var(--ol); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+
+.body-content { padding-bottom: 3rem; }
+.section-head { display: flex; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; margin-top: 3rem; }
+.section-head:first-child { margin-top: 0; }
+.section-num-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; white-space: nowrap; padding-top: 0.3rem; }
+.section-head h2 { font-family: 'Life Savers', cursive; font-size: 1.6rem; font-weight: 700; color: var(--bf); line-height: 1.15; letter-spacing: .02em; }
+
+.prose { font-size: 0.95rem; line-height: 1.85; color: #2e2718; font-weight: 300; margin-bottom: 1.1rem; }
+.prose strong { color: var(--bf); font-weight: 600; }
+.prose em { color: var(--ol); font-style: italic; }
+
+.pull-quote { border-left: 3px solid var(--cw); margin: 2rem 0; padding: 0.5rem 0 0.5rem 1.75rem; }
+.pull-quote p { font-family: 'Life Savers', cursive; font-size: 1.35rem; font-weight: 700; color: var(--bf); line-height: 1.35; letter-spacing: .02em; }
+.pull-quote cite { display: block; font-family: 'Geologica', sans-serif; font-size: 0.72rem; color: var(--cw); font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; margin-top: 0.6rem; font-style: normal; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin: 2rem 0; }
+.two-col .img-placeholder { height: 200px; }
+
+.field-note { background: var(--light-cw); border-left: 3px solid var(--sc); padding: 0.9rem 1.2rem; margin: 1.5rem 0; border-radius: 0 6px 6px 0; }
+.field-note-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cw); font-weight: 600; margin-bottom: 0.35rem; }
+.field-note p { font-size: 0.85rem; line-height: 1.65; color: #3a2e1a; font-weight: 400; }
+
+.s-rule { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+.chapter-checklist { margin: 3rem 0 0; padding: 2rem 0 0; border-top: 1px solid var(--border); }
+.checklist-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ol); font-weight: 600; margin-bottom: 1.25rem; }
+.checklist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 2rem; }
+.check-item { display: flex; align-items: center; gap: 0.75rem; font-size: 0.875rem; color: #2e2718; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+.check-box { width: 16px; height: 16px; border: 1.5px solid var(--border-med); border-radius: 3px; flex-shrink: 0; }
+
+.community-resources { margin-top: 3rem; padding-top: 2.5rem; border-top: 2px solid var(--border-med); }
+.cr-eyebrow { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; margin-bottom: 0.4rem; }
+.cr-title { font-family: 'Life Savers', cursive; font-size: 1.4rem; font-weight: 700; color: var(--bf); margin-bottom: 0.6rem; letter-spacing: .02em; }
+.cr-intro { font-size: 0.88rem; color: #4a3f2a; font-weight: 300; line-height: 1.7; margin-bottom: 1.75rem; max-width: 560px; }
+.resource-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.resource-item { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; transition: border-color 0.15s; }
+.resource-item:hover { border-color: var(--ol); }
+.resource-icon { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+.resource-icon.yt { background: #FFF0F0; }
+.resource-icon.blog { background: var(--light-ol); }
+.resource-type { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--cw); margin-bottom: 0.2rem; }
+.resource-name { font-weight: 600; font-size: 0.88rem; color: var(--bf); margin-bottom: 0.2rem; line-height: 1.3; }
+.resource-source { font-size: 0.75rem; color: var(--ol); font-weight: 500; margin-bottom: 0.25rem; }
+.resource-desc { font-size: 0.8rem; color: #5a4e38; line-height: 1.55; font-weight: 300; }
+
+.chapter-nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0 4rem; border-top: 1px solid var(--border); margin-top: 2.5rem; }
+.nav-link { text-decoration: none; }
+.nav-link.prev { opacity: 0.5; }
+.nav-dir { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ol); font-weight: 600; margin-bottom: 0.3rem; }
+.nav-title { font-family: 'Life Savers', cursive; font-size: 1rem; font-weight: 700; color: var(--bf); letter-spacing: .02em; }
+.nav-btn { background: var(--bf); color: #fff; border: none; border-radius: 6px; padding: 0.65rem 1.4rem; font-family: 'Geologica', sans-serif; font-size: 0.82rem; font-weight: 500; cursor: pointer; letter-spacing: 0.03em; text-decoration: none; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<header class="sc-header">
+  <div class="sc-header-in">
+    <a class="sc-logo" href="../index.html"><img src="../assets/img/logo-primary.png" alt="Sprout Chaser home"></a>
+    <nav class="sc-menu" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../playbook/index.html" aria-current="page">The Gardener’s Playbook</a>
+      <a href="../plants/index.html">Plant Profiles</a>
+      <a href="../planner/index.html">Planner</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../index.html#about">About</a>
+      <a class="sc-btn" href="../playbook/chapter-01.html">Start Growing →</a>
+    </nav>
+  </div>
+  <div class="sc-progress" aria-hidden="true"><span style="width:35.3%"></span></div>
+</header>
+
+<div class="guide-layout"><aside class="guide-toc" aria-label="Playbook chapters"><details open id="toc"><summary>The Gardener’s Playbook</summary><a class="toc-cover" href="index.html">← Playbook home</a><div class="toc-part"><p class="toc-part-name">Part 1 · Plan</p><ol><li><a href="chapter-01.html"><span>01</span>Choosing Your Location</a></li><li><a href="chapter-02.html"><span>02</span>Sizing Your Garden</a></li><li><a href="chapter-03.html"><span>03</span>Selecting What to Grow</a></li><li><a href="chapter-04.html"><span>04</span>Planning and Planting Strategy</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 2 · Prepare</p><ol><li><a href="chapter-05.html"><span>05</span>Soil</a></li><li><a href="chapter-06.html" aria-current="page"><span>06</span>Preparing the Area</a></li><li><a href="chapter-07.html"><span>07</span>Pest-Proofing Before You Plant</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 3 · Plant</p><ol><li><a href="chapter-08.html"><span>08</span>Seeds</a></li><li><a href="chapter-09.html"><span>09</span>Starting Seeds Indoors</a></li><li><a href="chapter-10.html"><span>10</span>Direct Sowing and Transplanting</a></li><li><a href="chapter-11.html"><span>11</span>Watering</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 4 · Tend</p><ol><li><a href="chapter-12.html"><span>12</span>Maintenance and Pest Management</a></li><li><a href="chapter-13.html"><span>13</span>Disease Management</a></li><li><a href="chapter-14.html"><span>14</span>Supporting Your Plants</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 5 · Harvest and Renew</p><ol><li><a href="chapter-15.html"><span>15</span>Harvesting</a></li><li><a href="chapter-16.html"><span>16</span>Saving Seed and Prepping for Next Year</a></li><li><a href="chapter-17.html"><span>17</span>Working With Nature</a></li></ol></div></details></aside><main class="chapter-wrap">
+
+  <div class="opener">
+    <div class="opener-eyebrow">
+      <div class="eyebrow-rule"></div>
+      <span class="eyebrow-text">Chapter 06 · The Gardener’s Playbook</span><span class="part-tag">Part 2 · Prepare</span>
+    </div>
+    <h1 class="chapter-title">Preparing <span>the Area</span></h1>
+    <div class="opener-deck">
+      <p class="deck-lead">
+        What you do to the ground before anything goes in matters as much as what you plant. <strong>Clearing, building, and filling the right way sets up every season that follows.</strong>
+      </p>
+      <div class="deck-right">
+        <p>This chapter covers how to clear an existing area without exhausting yourself, how to build or choose a raised bed, and how to fill it in a way that gives roots what they need from the start. A little groundwork upfront saves a lot of effort over the course of a growing season.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-content">
+
+    <div class="section-head">
+      <span class="section-num-label">01</span>
+      <h2>Clearing grass and weeds without killing yourself doing it</h2>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p class="prose">If you are starting with a lawn or an overgrown area, the most practical clearing method is layering cardboard or contractor's paper directly over the existing grass and weeds, then covering that with at least six inches of wood chips.</p>
+        <p class="prose">The cardboard or paper blocks light from reaching whatever is underneath, which stops growth without requiring you to dig anything out. It breaks down over time on its own, so it does not interfere with drainage or soil biology the way landscape fabric does. The wood chips hold it in place and add their own benefits on top.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-10.jpg" alt="A thick layer of wood chip mulch around a shrub" loading="lazy" style="height: 210px; object-position: center 70%;">
+        <figcaption>Photo by <a href="https://www.flickr.com/photos/oregonstateuniversity/9424099550">Al Shay, Oregon State University</a> on Flickr, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption>
+      </figure>
+    </div>
+
+    <div class="field-note">
+      <div class="field-note-label">On landscape fabric</div>
+      <p>Landscape fabric is a common choice but worth avoiding in a food garden. It restricts water and air movement into the soil and keeps breaking-down mulch from reaching the soil below. Cardboard and contractor's paper do the same job of blocking light and suppressing weeds, and they break down into something useful rather than sitting in the ground indefinitely.</p>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">02</span>
+      <h2>Arborist wood chips and why they are worth sourcing</h2>
+    </div>
+
+    <p class="prose">Not all wood chips are equal for this purpose. Arborist wood chips, the ones that come from freshly cut trees and still contain leaves, needles, and small sticks, are the most beneficial. They attract worms because of the organic material mixed in, and they are broken down over time by fungi, which builds the kind of soil biology that supports a healthy garden.</p>
+
+    <p class="prose">Two common concerns come up around wood chips. The first is nitrogen: wood chips will not rob your soil of nitrogen when they are used as a surface mulch. That issue only arises when wood chips are mixed directly into the soil. Laying them on top, which is how they are used here, does not create that problem. The second concern is termites. Studies have found wood mulch does not draw termites into an area, but it keeps soil moist, so keep it several inches back from your home’s foundation.</p>
+
+    <p class="prose">Arborist wood chips are often free. Tree services are frequently looking for somewhere to offload them. Searching locally or using a service like Chip Drop can connect you with a load at little to no cost.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">03</span>
+      <h2>Managing perennial weeds over time</h2>
+    </div>
+
+    <p class="prose">Some weeds, particularly perennial ones with deep root systems, will push through even a thick layer of wood chips. When that happens, the most effective approach is to remove the leaves as soon as they appear. A plant that cannot photosynthesize cannot sustain itself. Stripping the leaves repeatedly, without necessarily digging out the roots all at once, starves the plant gradually and eventually eliminates it.</p>
+
+    <p class="prose">This approach is less exhausting than trying to remove every root system in a single session. Spreading the work over a season is more realistic and produces the same result over time.</p>
+
+    <div class="pull-quote">
+      <p>"To forget how to dig the earth and tend the soil is to forget ourselves."</p>
+      <cite>Mahatma Gandhi</cite>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">04</span>
+      <h2>Building raised beds</h2>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p class="prose">When it comes to materials, metal raised beds are a solid choice. They last significantly longer than wood, do not rot, and are available in a range of sizes. Galvanized steel beds in particular have become widely available and reasonably priced.</p>
+        <p class="prose">Common lumber works too and is less expensive upfront, though it typically lasts around four to five years before needing replacement. Older pressure-treated lumber, made with arsenic before 2004, is worth avoiding for food beds. Newer copper-treated lumber is considered low risk, and lining the inside walls reduces leaching further.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-11.jpg" alt="A newly built wooden raised bed filled with soil" loading="lazy" style="height: 210px; object-position: center 75%;">
+        <figcaption>Photo by <a href="https://www.flickr.com/photos/suburbandollar/4517233813/">Kyle @SuburbanDollar.com</a> on Flickr, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
+      </figure>
+    </div>
+
+    <p class="prose">Recycled materials like pallets are another option if budget is a consideration. They require more effort to work with and will not last as long, but they can get a bed built without a significant investment. If you use them, choose pallets stamped HT (heat treated) and skip any marked MB, which were fumigated with methyl bromide. The key dimension to keep in mind regardless of material is width: <strong>no wider than four feet</strong> so you can reach the center from either side without stepping in.</p>
+
+    <p class="prose">For beds with significant height, around 24 to 32 inches, adding hardware cloth to the bottom before filling protects against gophers and other burrowing pests coming up from underneath.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">05</span>
+      <h2>Filling the bed</h2>
+    </div>
+
+    <p class="prose">Native soil on its own is usually a poor fill for a raised bed. It is often too dense, drains poorly, and compacts quickly. The goal is to fill the bed with something that has better structure, better drainage, and a higher organic matter content than whatever is in the ground.</p>
+
+    <p class="prose">For most annual vegetables, roots only need about 12 to 14 inches of quality soil to do their work. If you have a tall bed, filling the entire depth with premium soil is neither necessary nor cost-effective. The lower portion can be filled with composted wood chips, rotted logs, or other bulky organic material. This is the principle behind hugelkultur, a method of burying organic matter beneath the planting zone where it slowly breaks down, retains moisture, and provides a slow nutrient release over time.</p>
+
+    <div class="field-note">
+      <div class="field-note-label">On wood chips as a bed filler</div>
+      <p>Composted wood chips, not fresh arborist chips, work well as a base fill in a tall raised bed. Fresh chips should stay on the surface as mulch. Composted chips have already begun breaking down and will not create nitrogen competition at the root level. The distinction matters and is worth paying attention to when sourcing materials.</p>
+    </div>
+
+    <p class="prose">The top 12 to 14 inches should be filled with your soil mix, whether that is a purchased bagged soil or a homemade blend of coco coir or peat moss, compost, perlite, and vermiculite. That is what your plants will be rooting into, so quality in that layer is where the investment makes the most difference.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">06</span>
+      <h2>Mulching once the bed is planted</h2>
+    </div>
+
+    <p class="prose">Once plants are in the ground, applying a layer of mulch around them does several things at once. It suppresses weeds, retains soil moisture, moderates soil temperature, and as it breaks down, it feeds the soil biology below.</p>
+
+    <p class="prose">Straw and wood chips are both suitable for vegetable beds. Leaves work well too, particularly if you have them available in fall. The main thing to avoid is piling mulch directly against plant stems, which can cause rot at the base. Keep a small gap around each stem and let the mulch cover the surrounding soil.</p>
+
+    <!-- CHECKLIST -->
+    <div class="chapter-checklist">
+      <div class="checklist-label">Chapter 06 preparation checklist</div>
+      <div class="checklist-grid">
+        <div class="check-item"><div class="check-box"></div>Cardboard or contractor's paper sourced for area clearing</div>
+        <div class="check-item"><div class="check-box"></div>Arborist wood chips sourced (local tree service or Chip Drop)</div>
+        <div class="check-item"><div class="check-box"></div>Landscape fabric avoided</div>
+        <div class="check-item"><div class="check-box"></div>Perennial weeds identified and removal plan in place</div>
+        <div class="check-item"><div class="check-box"></div>Bed material selected (metal, lumber, or recycled)</div>
+        <div class="check-item"><div class="check-box"></div>Bed width kept to 4 ft maximum</div>
+        <div class="check-item"><div class="check-box"></div>Hardware cloth added at base if gophers are a concern</div>
+        <div class="check-item"><div class="check-box"></div>Lower bed depth filled with composted chips or organic matter</div>
+        <div class="check-item"><div class="check-box"></div>Top 12 to 14 inches filled with quality soil mix</div>
+        <div class="check-item"><div class="check-box"></div>Mulch applied around plants after planting</div>
+      </div>
+    </div>
+
+    <!-- COMMUNITY RESOURCES -->
+    <div class="community-resources">
+      <div class="cr-eyebrow">Further reading</div>
+      <div class="cr-title">Community Resources</div>
+      <p class="cr-intro">Resources on sheet mulching, wood chip sourcing, raised bed construction, and hugelkultur for deeper reading on what this chapter covers.</p>
+
+      <div class="resource-list">
+
+        <a class="resource-item" href="https://getchipdrop.com" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Website</div>
+            <div class="resource-name">Chip Drop</div>
+            <div class="resource-source">Chip Drop</div>
+            <div class="resource-desc">A free service that connects homeowners with local arborists who need to offload wood chips. You request a delivery and an arborist in your area drops a load when they have one available. Most deliveries are free or low cost.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.unh.edu/resource/preparing-vegetable-garden-site" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-olive-leaf.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Preparing a Vegetable Garden Site</div>
+            <div class="resource-source">University of New Hampshire Extension</div>
+            <div class="resource-desc">Covers clearing grass and weeds by smothering and tillage. Includes guidance on cover crops, bed prep, and soil protection before the first planting season.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://www.canr.msu.edu/resources/preparing_the_smart_vegetable_garden" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Preparing the Smart Vegetable Garden</div>
+            <div class="resource-source">Michigan State University Extension</div>
+            <div class="resource-desc">A practical overview of soil preparation, mulching, and bed layout. Covers bed width, compost, and sheet composting for new beds.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.umn.edu/planting-and-growing-guides/raised-bed-gardens" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Raised Bed Gardens</div>
+            <div class="resource-source">University of Minnesota Extension</div>
+            <div class="resource-desc">A comprehensive resource to raised bed construction, sizing, materials, and soil filling. Covers hugelkultur and lasagna layering as alternatives for filling deep beds, alongside standard soil mixes and drainage considerations.</div>
+          </div>
+        </a>
+
+        </div>
+    </div>
+
+    <!-- CHAPTER NAV -->
+    <div class="chapter-nav">
+      <a href="chapter-05.html" class="nav-link prev">
+        <div class="nav-dir">← Previous</div>
+        <div class="nav-title">05 · Soil</div>
+      </a>
+      <a href="chapter-07.html" class="nav-btn">Next: Pest-Proofing Before You Plant →</a>
+    </div>
+
+  </div>
+</main>
+</div>
+<footer class="sc-footer">
+  <div class="sc-footer-in">
+    <div>
+      <h4>Sprout Chaser</h4>
+      <p>Food sovereignty through education, homesteading resources and seasonal seedlings. Take control of what you eat and where it comes from.</p>
+    </div>
+    <div>
+      <h4>The Gardener’s Playbook</h4>
+      <ul><li><a href="../playbook/chapter-01.html">Part 1 · Plan</a></li><li><a href="../playbook/chapter-05.html">Part 2 · Prepare</a></li><li><a href="../playbook/chapter-08.html">Part 3 · Plant</a></li><li><a href="../playbook/chapter-12.html">Part 4 · Tend</a></li><li><a href="../playbook/chapter-15.html">Part 5 · Harvest and Renew</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../playbook/index.html">Playbook home</a></li>
+        <li><a href="../playbook/index.html#contents">All chapters</a></li>
+        <li><a href="../plants/index.html">All plant profiles</a></li>
+        <li><a href="../planner/index.html">The Garden Heaux Planner</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+        <li><a href="../index.html#about">About Sprout Chaser</a></li>
+      </ul>
+    </div>
+    <div class="sc-footer-base">
+      <span>Sprout Chaser is part of The Coterie Nexus.</span>
+      <span>Grown in Long Beach, California.</span>
+    </div>
+  </div>
+</footer>
+<script>{const d=document.getElementById("toc");if(d&&matchMedia("(max-width:1020px)").matches)d.open=false;}</script>
+
+
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 15: Harvesting — The Gardener’s Playbook | Sprout Chaser</title>
+<meta name="claude:search" content="Chapter 15 of the Sprout Chaser Gardener’s Playbook, Harvesting. A wide reading page with a chapter sidebar, checklist, trusted resources and previous and next chapter links.">
+<style>
+:root {
+  --bf: #283618;
+  --ol: #606C38;
+  --cw: #BC6C25;
+  --sc: #DDA15E;
+  --pb: #171009;
+  --cream: #FAF6EE;
+  --warm: #F5EFE3;
+  --light-ol: #EDF0E4;
+  --light-cw: #FDF3E7;
+  --border: rgba(40,54,24,0.13);
+  --border-med: rgba(40,54,24,0.22);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--cream); font-family: 'Geologica', sans-serif; color: var(--pb); }
+
+.site-nav { background: var(--cream); border-bottom: 1px solid var(--border); padding: 0 2.5rem; position: sticky; top: 0; z-index: 50; }
+.nav-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 48px; }
+.nav-brand { font-family: 'Life Savers', cursive; font-weight: 800; font-size: 1rem; color: var(--bf); text-decoration: none; letter-spacing: .02em; }
+.nav-right { display: flex; align-items: center; gap: 1.5rem; }
+.nav-chapter { font-size: 0.72rem; color: var(--ol); font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
+.nav-progress { display: flex; gap: 3px; }
+.prog-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border-med); }
+.prog-dot.done { background: var(--bf); }
+.prog-dot.active { background: var(--ol); }
+
+.chapter-wrap { max-width: 780px; margin: 0 auto; padding: 0 2.5rem; }
+.opener { padding: 4rem 0 0; border-bottom: 1px solid var(--border); margin-bottom: 3.5rem; }
+.opener-eyebrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+.eyebrow-rule { width: 32px; height: 2px; background: var(--cw); }
+.eyebrow-text { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cw); font-weight: 600; }
+.chapter-title { font-family: 'Life Savers', cursive; font-size: clamp(3rem, 8vw, 4.5rem); font-weight: 800; color: var(--bf); line-height: 1.0; margin-bottom: 2rem; letter-spacing: .02em; }
+.chapter-title span { color: var(--ol); }
+.opener-deck { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding-bottom: 3rem; align-items: start; }
+.deck-lead { font-size: 1.15rem; line-height: 1.65; color: var(--bf); font-weight: 400; }
+.deck-lead strong { font-weight: 600; }
+.deck-right p { font-size: 0.9rem; line-height: 1.75; color: #4a3f2a; font-weight: 300; }
+
+.img-placeholder { background: var(--light-ol); border: 1px dashed var(--border-med); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; color: var(--ol); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+
+.body-content { padding-bottom: 3rem; }
+.section-head { display: flex; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; margin-top: 3rem; }
+.section-head:first-child { margin-top: 0; }
+.section-num-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; white-space: nowrap; padding-top: 0.3rem; }
+.section-head h2 { font-family: 'Life Savers', cursive; font-size: 1.6rem; font-weight: 700; color: var(--bf); line-height: 1.15; letter-spacing: .02em; }
+
+.prose { font-size: 0.95rem; line-height: 1.85; color: #2e2718; font-weight: 300; margin-bottom: 1.1rem; }
+.prose strong { color: var(--bf); font-weight: 600; }
+.prose em { color: var(--ol); font-style: italic; }
+
+.pull-quote { border-left: 3px solid var(--cw); margin: 2rem 0; padding: 0.5rem 0 0.5rem 1.75rem; }
+.pull-quote p { font-family: 'Life Savers', cursive; font-size: 1.35rem; font-weight: 700; color: var(--bf); line-height: 1.35; letter-spacing: .02em; }
+.pull-quote cite { display: block; font-family: 'Geologica', sans-serif; font-size: 0.72rem; color: var(--cw); font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; margin-top: 0.6rem; font-style: normal; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin: 2rem 0; }
+.two-col .img-placeholder { height: 200px; }
+
+.field-note { background: var(--light-cw); border-left: 3px solid var(--sc); padding: 0.9rem 1.2rem; margin: 1.5rem 0; border-radius: 0 6px 6px 0; }
+.field-note-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cw); font-weight: 600; margin-bottom: 0.35rem; }
+.field-note p { font-size: 0.85rem; line-height: 1.65; color: #3a2e1a; font-weight: 400; }
+
+.s-rule { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+.chapter-checklist { margin: 3rem 0 0; padding: 2rem 0 0; border-top: 1px solid var(--border); }
+.checklist-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ol); font-weight: 600; margin-bottom: 1.25rem; }
+.checklist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 2rem; }
+.check-item { display: flex; align-items: center; gap: 0.75rem; font-size: 0.875rem; color: #2e2718; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+.check-box { width: 16px; height: 16px; border: 1.5px solid var(--border-med); border-radius: 3px; flex-shrink: 0; }
+
+.community-resources { margin-top: 3rem; padding-top: 2.5rem; border-top: 2px solid var(--border-med); }
+.cr-eyebrow { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; margin-bottom: 0.4rem; }
+.cr-title { font-family: 'Life Savers', cursive; font-size: 1.4rem; font-weight: 700; color: var(--bf); margin-bottom: 0.6rem; letter-spacing: .02em; }
+.cr-intro { font-size: 0.88rem; color: #4a3f2a; font-weight: 300; line-height: 1.7; margin-bottom: 1.75rem; max-width: 560px; }
+.resource-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.resource-item { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; transition: border-color 0.15s; }
+.resource-item:hover { border-color: var(--ol); }
+.resource-icon { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; background: var(--light-ol); }
+.resource-type { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--cw); margin-bottom: 0.2rem; }
+.resource-name { font-weight: 600; font-size: 0.88rem; color: var(--bf); margin-bottom: 0.2rem; line-height: 1.3; }
+.resource-source { font-size: 0.75rem; color: var(--ol); font-weight: 500; margin-bottom: 0.25rem; }
+.resource-desc { font-size: 0.8rem; color: #5a4e38; line-height: 1.55; font-weight: 300; }
+
+.chapter-nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0 4rem; border-top: 1px solid var(--border); margin-top: 2.5rem; }
+.nav-link { text-decoration: none; }
+.nav-link.prev { opacity: 0.5; }
+.nav-dir { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ol); font-weight: 600; margin-bottom: 0.3rem; }
+.nav-title { font-family: 'Life Savers', cursive; font-size: 1rem; font-weight: 700; color: var(--bf); letter-spacing: .02em; }
+.nav-btn { background: var(--bf); color: #fff; border: none; border-radius: 6px; padding: 0.65rem 1.4rem; font-family: 'Geologica', sans-serif; font-size: 0.82rem; font-weight: 500; cursor: pointer; letter-spacing: 0.03em; text-decoration: none; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<header class="sc-header">
+  <div class="sc-header-in">
+    <a class="sc-logo" href="../index.html"><img src="../assets/img/logo-primary.png" alt="Sprout Chaser home"></a>
+    <nav class="sc-menu" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../playbook/index.html" aria-current="page">The Gardener’s Playbook</a>
+      <a href="../plants/index.html">Plant Profiles</a>
+      <a href="../planner/index.html">Planner</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../index.html#about">About</a>
+      <a class="sc-btn" href="../playbook/chapter-01.html">Start Growing →</a>
+    </nav>
+  </div>
+  <div class="sc-progress" aria-hidden="true"><span style="width:88.2%"></span></div>
+</header>
+
+<div class="guide-layout"><aside class="guide-toc" aria-label="Playbook chapters"><details open id="toc"><summary>The Gardener’s Playbook</summary><a class="toc-cover" href="index.html">← Playbook home</a><div class="toc-part"><p class="toc-part-name">Part 1 · Plan</p><ol><li><a href="chapter-01.html"><span>01</span>Choosing Your Location</a></li><li><a href="chapter-02.html"><span>02</span>Sizing Your Garden</a></li><li><a href="chapter-03.html"><span>03</span>Selecting What to Grow</a></li><li><a href="chapter-04.html"><span>04</span>Planning and Planting Strategy</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 2 · Prepare</p><ol><li><a href="chapter-05.html"><span>05</span>Soil</a></li><li><a href="chapter-06.html"><span>06</span>Preparing the Area</a></li><li><a href="chapter-07.html"><span>07</span>Pest-Proofing Before You Plant</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 3 · Plant</p><ol><li><a href="chapter-08.html"><span>08</span>Seeds</a></li><li><a href="chapter-09.html"><span>09</span>Starting Seeds Indoors</a></li><li><a href="chapter-10.html"><span>10</span>Direct Sowing and Transplanting</a></li><li><a href="chapter-11.html"><span>11</span>Watering</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 4 · Tend</p><ol><li><a href="chapter-12.html"><span>12</span>Maintenance and Pest Management</a></li><li><a href="chapter-13.html"><span>13</span>Disease Management</a></li><li><a href="chapter-14.html"><span>14</span>Supporting Your Plants</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 5 · Harvest and Renew</p><ol><li><a href="chapter-15.html" aria-current="page"><span>15</span>Harvesting</a></li><li><a href="chapter-16.html"><span>16</span>Saving Seed and Prepping for Next Year</a></li><li><a href="chapter-17.html"><span>17</span>Working With Nature</a></li></ol></div></details></aside><main class="chapter-wrap">
+
+  <div class="opener">
+    <div class="opener-eyebrow">
+      <div class="eyebrow-rule"></div>
+      <span class="eyebrow-text">Chapter 15 · The Gardener’s Playbook</span><span class="part-tag">Part 5 · Harvest and Renew</span>
+    </div>
+    <h1 class="chapter-title"><span>Harvesting</span></h1>
+    <div class="opener-deck">
+      <p class="deck-lead">
+        After months of tending, the harvest feels like a destination. In practice, it is more of an ongoing conversation with the garden. <strong>How and when you harvest shapes what the plant does next.</strong>
+      </p>
+      <div class="deck-right">
+        <p>This chapter covers harvest timing, how to use a sharp knife rather than snapping stems, the logic of picking early and often, proper curing and storage for crops that need it, what to do with overripe fruit, and how recording your harvests over time becomes one of the most useful things you can do as a grower.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-content">
+
+    <div class="section-head">
+      <span class="section-num-label">01</span>
+      <h2>Do not let fruit sit overripe on the vine</h2>
+    </div>
+
+    <div class="two-col pb-fill">
+      <div>
+        <p class="prose">Overripe fruit left in the garden becomes a problem on multiple fronts. It attracts pests looking for easy food, it can harbor fungal disease, and it signals to the plant that its reproductive goal has been achieved. That last point matters practically: a plant that has successfully ripened seed to maturity will slow or stop producing new flowers. Removing fruit before it reaches that stage keeps the plant in production mode.</p>
+        <p class="prose">Check the garden regularly during peak production season. A cucumber or summer squash that was the right size two days ago can be overripe and seedy today. Getting out there consistently means you catch things at the right moment rather than discovering them past it.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-22.jpg" alt="A hand holding three freshly picked cucumbers" loading="lazy" style="object-position: center 62%;">
+        <figcaption>Photo by <a href="https://www.pexels.com/photo/a-person-holding-freshly-harvested-cucumbers-9465751/">Marina Leonova</a> on Pexels</figcaption>
+      </figure>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">02</span>
+      <h2>When to harvest</h2>
+    </div>
+
+    <p class="prose">Morning is the best time to harvest most crops. Temperatures are lower, the plant is well-hydrated from overnight recovery, and the fruit has not been sitting in heat for hours. Strawberries, beans, and leafy greens in particular benefit from morning harvesting because they deteriorate faster after exposure to midday heat. A strawberry pulled in the cool morning will taste noticeably better and last longer than one pulled in the afternoon sun.</p>
+
+    <p class="prose">Evening is a reasonable second option when morning is not possible. The main thing to avoid is harvesting during the hottest part of the day when both the plant and the harvested fruit are under more stress than necessary.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">03</span>
+      <h2>Use a sharp knife</h2>
+    </div>
+
+    <p class="prose">Snapping or pulling fruit off a plant is convenient but it can damage the stem and create entry points for disease and pests. A clean cut with a sharp knife or scissors severs the stem at the right point without tearing tissue or stressing the surrounding growth.</p>
+
+    <p class="prose">For squash and cucumbers in particular, cutting through the stem cleanly matters. These plants have hollow or pithy stems that can be vulnerable to infection where they are broken. Getting in the habit of carrying a small folding knife or a pair of harvest scissors makes this easier and faster than it sounds.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">04</span>
+      <h2>Pick early and often for certain crops</h2>
+    </div>
+
+    <p class="prose">For cucumbers, summer squash, beans, and peas, frequent harvesting is part of how you get more from the plant over the course of the season. These crops are trying to produce seed. When a fruit is removed before it fully matures, the plant continues flowering and sets more fruit in another attempt. Leave a cucumber on the vine until it turns yellow and the plant gets the signal it needs, and flower production slows down considerably.</p>
+
+    <p class="prose">A cucumber that reaches the right size for eating is ready to pick regardless of whether it looks like a grocery store cucumber. Once it gets past that window, it turns seedy and tough, and the plant slows new fruit. Harvesting at the right time is about both quality and keeping the plant productive.</p>
+
+    <div class="field-note">
+      <div class="field-note-label">On winter squash</div>
+      <p>Winter squash follows different rules entirely. It needs to fully ripen on the vine before harvest, which means leaving it until the rind is hard and the skin color has fully developed. Do not harvest winter squash early. Unlike summer squash, its quality depends on complete maturation.</p>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">05</span>
+      <h2>Curing and storage</h2>
+    </div>
+
+    <p class="prose">Some crops need curing before they go into long-term storage. Curing is a short holding period under controlled temperature and humidity that toughens the skin, heals surface wounds, and helps the crop hold up through months of storage without rotting.</p>
+
+    <p class="prose"><strong>Potatoes</strong> should be cured at 50 to 60 degrees Fahrenheit with high humidity for ten to fourteen days after harvest. This hardens the skin and seals any cuts or bruises sustained during digging. After curing, they store best in a cool, dark, moist environment. Keep them out of light, which causes greening and the production of solanine.</p>
+
+    <p class="prose"><strong>Onions</strong> need two to four weeks of curing in a warm, well-ventilated spot with good airflow until the outer skins are completely dry and papery and the neck has tightened. Onions that are not properly cured will rot in storage. Once cured, they keep well in a cool, dry location.</p>
+
+    <p class="prose"><strong>Winter squash and pumpkins</strong> also benefit from a curing period at around 80 degrees Fahrenheit for one to two weeks to harden the skin and heal any surface cuts before going into storage. Skip this step for acorn squash, since curing lowers its quality and shortens its storage life.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">06</span>
+      <h2>What to do with overripe fruit</h2>
+    </div>
+
+    <p class="prose">Overripe produce that is past eating does not need to go in the garbage. A hot compost pile breaks it down into useful material. Chickens will happily eat overripe produce, as long as it is not moldy or rotten. The one place it should not go is back onto the garden surface, where it can attract pests and introduce disease.</p>
+
+    <p class="prose">Getting into the habit of dealing with overripe fruit promptly, either by composting it, giving it away, or finding another use for it, is one of those small maintenance habits that keeps the garden from becoming a problem as the season progresses.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">07</span>
+      <h2>Record your harvests</h2>
+    </div>
+
+    <p class="prose">Keeping a harvest record sounds like extra work but it turns into one of the most valuable gardening tools you have over time. Noting which varieties produced well, how much came from each bed, which crops struggled in a particular location, and when peak production happened for each crop gives you a picture of your specific garden that no book or website can provide.</p>
+
+    <p class="prose">After three or four seasons of records, patterns emerge. A tomato variety that outperformed everything else in a particular bed three years running tells you something. A cucumber that barely produced in one spot but thrived when moved tells you something. That kind of accumulated, site-specific knowledge shapes planting decisions in ways that genuinely improve outcomes season after season.</p>
+
+
+    <!-- CHECKLIST -->
+    <div class="chapter-checklist">
+      <div class="checklist-label">Chapter 15 harvesting checklist</div>
+      <div class="checklist-grid">
+        <div class="check-item"><div class="check-box"></div>Garden checked regularly during peak production season</div>
+        <div class="check-item"><div class="check-box"></div>Fruit harvested before it passes peak maturity</div>
+        <div class="check-item"><div class="check-box"></div>Morning or evening harvesting for heat-sensitive crops</div>
+        <div class="check-item"><div class="check-box"></div>Sharp knife or scissors used rather than snapping stems</div>
+        <div class="check-item"><div class="check-box"></div>Cucumbers, squash, beans, and peas picked early and often</div>
+        <div class="check-item"><div class="check-box"></div>Winter squash left to fully ripen before harvest</div>
+        <div class="check-item"><div class="check-box"></div>Potatoes cured 10 to 14 days before long-term storage</div>
+        <div class="check-item"><div class="check-box"></div>Onions cured 2 to 4 weeks before storage</div>
+        <div class="check-item"><div class="check-box"></div>Overripe fruit composted or removed, not left in the garden</div>
+        <div class="check-item"><div class="check-box"></div>Harvest journal kept with variety notes and yield observations</div>
+      </div>
+    </div>
+
+    <!-- COMMUNITY RESOURCES -->
+    <div class="community-resources">
+      <div class="cr-eyebrow">Further reading</div>
+      <div class="cr-title">Community Resources</div>
+      <p class="cr-intro">Verified resources on harvest timing, storage conditions, curing, and seed saving for home food gardens.</p>
+
+      <div class="resource-list">
+
+        <a class="resource-item" href="https://extension.umn.edu/planting-and-growing-guides/harvesting-and-storing-home-garden-vegetables" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Reference</div>
+            <div class="resource-name">Harvesting and Storing Home Garden Vegetables</div>
+            <div class="resource-source">University of Minnesota Extension</div>
+            <div class="resource-desc">A comprehensive crop-by-crop reference covering harvest indicators, optimal storage temperatures and humidity, curing requirements, and expected shelf life for every common vegetable. An essential reference to bookmark for the harvest season.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.umd.edu/resource/growing-potatoes-home-garden" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-olive-leaf.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Growing Potatoes in a Home Garden</div>
+            <div class="resource-source">University of Maryland Extension</div>
+            <div class="resource-desc">Covers the full potato growing cycle including harvest timing, how to avoid bruising during digging, curing requirements, and proper storage conditions. Includes specific temperature and humidity guidance for long-term storage.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.umn.edu/vegetables/growing-onions" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Growing Onions in Home Gardens</div>
+            <div class="resource-source">University of Minnesota Extension</div>
+            <div class="resource-desc">Covers onion harvest timing, how to identify when bulbs are ready, and the curing process in detail. Includes storage conditions and how improper curing leads to rot during storage.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://seedsavers.org/learn/seed-saving/" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Seed Saving</div>
+            <div class="resource-source">Seed Savers Exchange</div>
+            <div class="resource-desc">A thorough introduction to seed saving covering hybrid versus open-pollinated varieties, harvest and processing techniques for common crops, storage requirements, and how to maintain variety purity. The authoritative starting point for anyone interested in saving seed from their own garden.</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- CHAPTER NAV -->
+    <div class="chapter-nav">
+      <a href="chapter-14.html" class="nav-link prev">
+        <div class="nav-dir">← Previous</div>
+        <div class="nav-title">14 · Supporting Your Plants</div>
+      </a>
+      <a href="chapter-16.html" class="nav-btn">Next: Saving Seed and Prepping for Next Year →</a>
+    </div>
+
+  </div>
+</main>
+</div>
+<footer class="sc-footer">
+  <div class="sc-footer-in">
+    <div>
+      <h4>Sprout Chaser</h4>
+      <p>Food sovereignty through education, homesteading resources and seasonal seedlings. Take control of what you eat and where it comes from.</p>
+    </div>
+    <div>
+      <h4>The Gardener’s Playbook</h4>
+      <ul><li><a href="../playbook/chapter-01.html">Part 1 · Plan</a></li><li><a href="../playbook/chapter-05.html">Part 2 · Prepare</a></li><li><a href="../playbook/chapter-08.html">Part 3 · Plant</a></li><li><a href="../playbook/chapter-12.html">Part 4 · Tend</a></li><li><a href="../playbook/chapter-15.html">Part 5 · Harvest and Renew</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../playbook/index.html">Playbook home</a></li>
+        <li><a href="../playbook/index.html#contents">All chapters</a></li>
+        <li><a href="../plants/index.html">All plant profiles</a></li>
+        <li><a href="../planner/index.html">The Garden Heaux Planner</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+        <li><a href="../index.html#about">About Sprout Chaser</a></li>
+      </ul>
+    </div>
+    <div class="sc-footer-base">
+      <span>Sprout Chaser is part of The Coterie Nexus.</span>
+      <span>Grown in Long Beach, California.</span>
+    </div>
+  </div>
+</footer>
+<script>{const d=document.getElementById("toc");if(d&&matchMedia("(max-width:1020px)").matches)d.open=false;}</script>
+
+
+</body>
+</html>

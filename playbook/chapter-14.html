@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 14: Supporting Your Plants — The Gardener’s Playbook | Sprout Chaser</title>
+<meta name="claude:search" content="Chapter 14 of the Sprout Chaser Gardener’s Playbook, Supporting Your Plants. A wide reading page with a chapter sidebar, checklist, trusted resources and previous and next chapter links.">
+<style>
+:root {
+  --bf: #283618;
+  --ol: #606C38;
+  --cw: #BC6C25;
+  --sc: #DDA15E;
+  --pb: #171009;
+  --cream: #FAF6EE;
+  --warm: #F5EFE3;
+  --light-ol: #EDF0E4;
+  --light-cw: #FDF3E7;
+  --border: rgba(40,54,24,0.13);
+  --border-med: rgba(40,54,24,0.22);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--cream); font-family: 'Geologica', sans-serif; color: var(--pb); }
+
+.site-nav { background: var(--cream); border-bottom: 1px solid var(--border); padding: 0 2.5rem; position: sticky; top: 0; z-index: 50; }
+.nav-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 48px; }
+.nav-brand { font-family: 'Life Savers', cursive; font-weight: 800; font-size: 1rem; color: var(--bf); text-decoration: none; letter-spacing: .02em; }
+.nav-right { display: flex; align-items: center; gap: 1.5rem; }
+.nav-chapter { font-size: 0.72rem; color: var(--ol); font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
+.nav-progress { display: flex; gap: 3px; }
+.prog-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border-med); }
+.prog-dot.done { background: var(--bf); }
+.prog-dot.active { background: var(--ol); }
+
+.chapter-wrap { max-width: 780px; margin: 0 auto; padding: 0 2.5rem; }
+.opener { padding: 4rem 0 0; border-bottom: 1px solid var(--border); margin-bottom: 3.5rem; }
+.opener-eyebrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+.eyebrow-rule { width: 32px; height: 2px; background: var(--cw); }
+.eyebrow-text { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cw); font-weight: 600; }
+.chapter-title { font-family: 'Life Savers', cursive; font-size: clamp(3rem, 8vw, 4.5rem); font-weight: 800; color: var(--bf); line-height: 1.0; margin-bottom: 2rem; letter-spacing: .02em; }
+.chapter-title span { color: var(--ol); }
+.opener-deck { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding-bottom: 3rem; align-items: start; }
+.deck-lead { font-size: 1.15rem; line-height: 1.65; color: var(--bf); font-weight: 400; }
+.deck-lead strong { font-weight: 600; }
+.deck-right p { font-size: 0.9rem; line-height: 1.75; color: #4a3f2a; font-weight: 300; }
+
+.img-placeholder { background: var(--light-ol); border: 1px dashed var(--border-med); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; color: var(--ol); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+
+.body-content { padding-bottom: 3rem; }
+.section-head { display: flex; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; margin-top: 3rem; }
+.section-head:first-child { margin-top: 0; }
+.section-num-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; white-space: nowrap; padding-top: 0.3rem; }
+.section-head h2 { font-family: 'Life Savers', cursive; font-size: 1.6rem; font-weight: 700; color: var(--bf); line-height: 1.15; letter-spacing: .02em; }
+
+.prose { font-size: 0.95rem; line-height: 1.85; color: #2e2718; font-weight: 300; margin-bottom: 1.1rem; }
+.prose strong { color: var(--bf); font-weight: 600; }
+.prose em { color: var(--ol); font-style: italic; }
+
+.pull-quote { border-left: 3px solid var(--cw); margin: 2rem 0; padding: 0.5rem 0 0.5rem 1.75rem; }
+.pull-quote p { font-family: 'Life Savers', cursive; font-size: 1.35rem; font-weight: 700; color: var(--bf); line-height: 1.35; letter-spacing: .02em; }
+.pull-quote cite { display: block; font-family: 'Geologica', sans-serif; font-size: 0.72rem; color: var(--cw); font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; margin-top: 0.6rem; font-style: normal; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin: 2rem 0; }
+.two-col .img-placeholder { height: 200px; }
+
+.field-note { background: var(--light-cw); border-left: 3px solid var(--sc); padding: 0.9rem 1.2rem; margin: 1.5rem 0; border-radius: 0 6px 6px 0; }
+.field-note-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cw); font-weight: 600; margin-bottom: 0.35rem; }
+.field-note p { font-size: 0.85rem; line-height: 1.65; color: #3a2e1a; font-weight: 400; }
+
+.s-rule { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+.chapter-checklist { margin: 3rem 0 0; padding: 2rem 0 0; border-top: 1px solid var(--border); }
+.checklist-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ol); font-weight: 600; margin-bottom: 1.25rem; }
+.checklist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 2rem; }
+.check-item { display: flex; align-items: center; gap: 0.75rem; font-size: 0.875rem; color: #2e2718; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+.check-box { width: 16px; height: 16px; border: 1.5px solid var(--border-med); border-radius: 3px; flex-shrink: 0; }
+
+.community-resources { margin-top: 3rem; padding-top: 2.5rem; border-top: 2px solid var(--border-med); }
+.cr-eyebrow { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; margin-bottom: 0.4rem; }
+.cr-title { font-family: 'Life Savers', cursive; font-size: 1.4rem; font-weight: 700; color: var(--bf); margin-bottom: 0.6rem; letter-spacing: .02em; }
+.cr-intro { font-size: 0.88rem; color: #4a3f2a; font-weight: 300; line-height: 1.7; margin-bottom: 1.75rem; max-width: 560px; }
+.resource-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.resource-item { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; transition: border-color 0.15s; }
+.resource-item:hover { border-color: var(--ol); }
+.resource-icon { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; background: var(--light-ol); }
+.resource-type { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--cw); margin-bottom: 0.2rem; }
+.resource-name { font-weight: 600; font-size: 0.88rem; color: var(--bf); margin-bottom: 0.2rem; line-height: 1.3; }
+.resource-source { font-size: 0.75rem; color: var(--ol); font-weight: 500; margin-bottom: 0.25rem; }
+.resource-desc { font-size: 0.8rem; color: #5a4e38; line-height: 1.55; font-weight: 300; }
+
+.chapter-nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0 4rem; border-top: 1px solid var(--border); margin-top: 2.5rem; }
+.nav-link { text-decoration: none; }
+.nav-link.prev { opacity: 0.5; }
+.nav-dir { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ol); font-weight: 600; margin-bottom: 0.3rem; }
+.nav-title { font-family: 'Life Savers', cursive; font-size: 1rem; font-weight: 700; color: var(--bf); letter-spacing: .02em; }
+.nav-btn { background: var(--bf); color: #fff; border: none; border-radius: 6px; padding: 0.65rem 1.4rem; font-family: 'Geologica', sans-serif; font-size: 0.82rem; font-weight: 500; cursor: pointer; letter-spacing: 0.03em; text-decoration: none; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<header class="sc-header">
+  <div class="sc-header-in">
+    <a class="sc-logo" href="../index.html"><img src="../assets/img/logo-primary.png" alt="Sprout Chaser home"></a>
+    <nav class="sc-menu" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../playbook/index.html" aria-current="page">The Gardener’s Playbook</a>
+      <a href="../plants/index.html">Plant Profiles</a>
+      <a href="../planner/index.html">Planner</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../index.html#about">About</a>
+      <a class="sc-btn" href="../playbook/chapter-01.html">Start Growing →</a>
+    </nav>
+  </div>
+  <div class="sc-progress" aria-hidden="true"><span style="width:82.4%"></span></div>
+</header>
+
+<div class="guide-layout"><aside class="guide-toc" aria-label="Playbook chapters"><details open id="toc"><summary>The Gardener’s Playbook</summary><a class="toc-cover" href="index.html">← Playbook home</a><div class="toc-part"><p class="toc-part-name">Part 1 · Plan</p><ol><li><a href="chapter-01.html"><span>01</span>Choosing Your Location</a></li><li><a href="chapter-02.html"><span>02</span>Sizing Your Garden</a></li><li><a href="chapter-03.html"><span>03</span>Selecting What to Grow</a></li><li><a href="chapter-04.html"><span>04</span>Planning and Planting Strategy</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 2 · Prepare</p><ol><li><a href="chapter-05.html"><span>05</span>Soil</a></li><li><a href="chapter-06.html"><span>06</span>Preparing the Area</a></li><li><a href="chapter-07.html"><span>07</span>Pest-Proofing Before You Plant</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 3 · Plant</p><ol><li><a href="chapter-08.html"><span>08</span>Seeds</a></li><li><a href="chapter-09.html"><span>09</span>Starting Seeds Indoors</a></li><li><a href="chapter-10.html"><span>10</span>Direct Sowing and Transplanting</a></li><li><a href="chapter-11.html"><span>11</span>Watering</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 4 · Tend</p><ol><li><a href="chapter-12.html"><span>12</span>Maintenance and Pest Management</a></li><li><a href="chapter-13.html"><span>13</span>Disease Management</a></li><li><a href="chapter-14.html" aria-current="page"><span>14</span>Supporting Your Plants</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 5 · Harvest and Renew</p><ol><li><a href="chapter-15.html"><span>15</span>Harvesting</a></li><li><a href="chapter-16.html"><span>16</span>Saving Seed and Prepping for Next Year</a></li><li><a href="chapter-17.html"><span>17</span>Working With Nature</a></li></ol></div></details></aside><main class="chapter-wrap">
+
+  <div class="opener">
+    <div class="opener-eyebrow">
+      <div class="eyebrow-rule"></div>
+      <span class="eyebrow-text">Chapter 14 · The Gardener’s Playbook</span><span class="part-tag">Part 4 · Tend</span>
+    </div>
+    <h1 class="chapter-title">Supporting <span>Your Plants</span></h1>
+    <div class="opener-deck">
+      <p class="deck-lead">
+        Plants that grow without support tend to sprawl, break under their own weight, and become harder to manage as the season progresses. <strong>Getting support in place at planting time costs almost nothing extra and pays off through the whole growing season.</strong>
+      </p>
+      <div class="deck-right">
+        <p>This chapter covers staking, soft ties, trellising, supporting melons, pruning to a single stem, and the lowering and leaning technique for tall indeterminate tomatoes. All of it comes back to one principle: vertical space is one of the most underused resources in a garden.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-content">
+
+    <div class="section-head">
+      <span class="section-num-label">01</span>
+      <h2>Stake at planting, not later</h2>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p class="prose">Peppers, eggplants, and tall tomato varieties all need staking at some point in the season. The weight of developing fruit will eventually pull branches down and, in some cases, snap stems that have no support. The time to put a stake in is at planting, not after the problem has already started.</p>
+        <p class="prose">Driving a stake into soil that already has an established root system risks cutting through those roots. Damage done at that stage is not always visible but it does affect how well the plant takes up water and nutrients. Putting the stake in at planting avoids this entirely and means the support structure is already there when the plant starts to need it.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-20.jpg" alt="Tomato plants tied to a bamboo stake frame" loading="lazy" style="height: 210px;">
+        <figcaption>Photo by <a href="https://www.pexels.com/photo/green-tomatoes-on-vine-growing-in-garden-36610017/">Ivy Nguyen</a> on Pexels</figcaption>
+      </figure>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">02</span>
+      <h2>Use soft ties</h2>
+    </div>
+
+    <p class="prose">When tying plants to a stake or trellis, the material matters. A thin string or wire tied tightly around a stem will cut into it as the plant grows, eventually girdling the stem and cutting off the flow of water and nutrients above the tie point. The goal is to hold the stem in place, not constrict it.</p>
+
+    <p class="prose">Soft plant ties, tomato clips, strips of fabric cut from an old t-shirt, or commercial silicone ties all work well. The common thread is that they hold without digging in. When tying, leave a small amount of slack so the stem has room to expand as it grows rather than being held rigidly in one position.</p>
+
+    <div class="field-note">
+      <div class="field-note-label">On tomato clips</div>
+      <p>Tomato clips are small plastic clips designed to attach a stem to a string or wire trellis. They grip firmly enough to hold the plant without compressing the stem, and they can be moved up the string as the plant grows. For indeterminate tomatoes trained to a single string, they are worth having on hand from the start of the season.</p>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">03</span>
+      <h2>Trellising for vine crops</h2>
+    </div>
+
+    <p class="prose">Cucumbers, pole beans, and vining melons all benefit from being trained upward rather than allowed to sprawl across the soil. Growing vertically improves airflow through the plant canopy, which reduces the humidity that encourages fungal disease. It also makes the fruit easier to find and harvest, and frees up horizontal growing space for crops that cannot be trained upward.</p>
+
+    <p class="prose">A simple trellis of netting stretched between two stakes works well for cucumbers and beans. The plants will find the mesh and begin climbing on their own once they make contact. Guiding the growing tips into the mesh every few days when plants are young gets them started in the right direction.</p>
+
+    <p class="prose">For a small garden, training climbing crops up a fence or along the back wall of a raised bed is another option that costs nothing if the infrastructure is already there.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">04</span>
+      <h2>Supporting melons on the vine</h2>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p class="prose">Small melons and cantaloupes can be grown vertically on a trellis. As the fruit develops and gains weight, it needs to be supported so it does not pull off the vine prematurely. A piece of fabric mesh, netting, or even an old piece of row cover material tied into a sling under the melon and secured to the trellis gives the fruit something to rest in as it grows.</p>
+        <p class="prose">Without this support, a melon that reaches significant weight may drop before it ripens, splitting on impact with the ground. Checking developing melons every few days and adding a sling once the fruit reaches the size of a tennis ball catches the problem before it becomes a loss.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-21.jpg" alt="Winter melons hanging from an overhead trellis" loading="lazy" style="height: 200px;">
+        <figcaption>Photo by <a href="https://pixabay.com/photos/winter-melon-plant-climbing-521410/">motolala</a> on Pixabay</figcaption>
+      </figure>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">05</span>
+      <h2>Pruning to a single stem</h2>
+    </div>
+
+    <p class="prose">Indeterminate tomatoes, the varieties that continue to grow and produce fruit until frost or disease stops them, will naturally branch out from every leaf node. Each of those side shoots is called a sucker. If left unpruned, an indeterminate tomato becomes a large bush with many stems, each competing for energy that could be going toward fruit production.</p>
+
+    <p class="prose">Pruning to a single stem means removing suckers as they appear, keeping the plant growing as one central leader. This approach allows more tomatoes to be grown in a given space since each plant takes up less horizontal room.</p>
+
+    <p class="prose">Pruning also improves airflow through the canopy, which reduces disease pressure, and makes fruit easier to find and harvest. The tradeoff is that it requires more consistent attention through the season. Suckers grow quickly and become harder to remove cleanly once they are more than a few inches long.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">06</span>
+      <h2>Lowering and leaning</h2>
+    </div>
+
+    <p class="prose">Indeterminate tomatoes trained to a single string will eventually reach the top of whatever trellis system is in place. Rather than stopping production at that point, a technique called lowering and leaning extends the productive life of the plant significantly.</p>
+
+    <p class="prose">The plant is carefully unclipped from the string, the string is lowered, and the base of the stem is leaned along the ground or a low support while the growing tip is re-positioned at a workable height. The buried or resting portion of the stem often develops additional roots. The portion of the plant that still has fruit continues to ripen, and the growing tip continues to produce new flowers and fruit above it.</p>
+
+    <p class="prose">This technique requires a trellis system where the string can be lowered, typically a wire strung between posts at a fixed height. It takes a little practice to get comfortable with but becomes straightforward once you have done it a couple of times.</p>
+
+
+    <!-- CHECKLIST -->
+    <div class="chapter-checklist">
+      <div class="checklist-label">Chapter 14 plant support checklist</div>
+      <div class="checklist-grid">
+        <div class="check-item"><div class="check-box"></div>Stakes installed at planting for peppers, eggplants, and tall tomatoes</div>
+        <div class="check-item"><div class="check-box"></div>Soft ties, tomato clips, or fabric strips used for tying</div>
+        <div class="check-item"><div class="check-box"></div>Ties left with slack to allow for stem growth</div>
+        <div class="check-item"><div class="check-box"></div>Trellis in place for cucumbers, beans, and vining melons</div>
+        <div class="check-item"><div class="check-box"></div>Climbing plants guided into mesh when young</div>
+        <div class="check-item"><div class="check-box"></div>Melon slings added once fruit reaches tennis ball size</div>
+        <div class="check-item"><div class="check-box"></div>Suckers removed regularly on indeterminate tomatoes</div>
+        <div class="check-item"><div class="check-box"></div>Lowering and leaning technique planned for tall tomato plants</div>
+      </div>
+    </div>
+
+    <!-- COMMUNITY RESOURCES -->
+    <div class="community-resources">
+      <div class="cr-eyebrow">Further reading</div>
+      <div class="cr-title">Community Resources</div>
+      <p class="cr-intro">Verified resources on staking, trellising, and pruning for home vegetable gardens, with specific guidance on tomatoes and vine crops.</p>
+
+      <div class="resource-list">
+
+        <a class="resource-item" href="https://extension.umn.edu/planting-and-growing-guides/trellises-and-cages" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Trellises and Cages to Support Garden Vegetables</div>
+            <div class="resource-source">University of Minnesota Extension</div>
+            <div class="resource-desc">A comprehensive resource covering trellis types, stake selection, how to support vine crops including cucumbers, beans, and small melons, and the full range of tomato support options from basic cages to single-post systems.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.umn.edu/yard-and-garden-news/three-ways-trellis-tomatoes" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Three Ways to Trellis Tomatoes</div>
+            <div class="resource-source">University of Minnesota Extension</div>
+            <div class="resource-desc">A focused comparison of tomato cages, single post systems, and the basketweave method, with guidance on which works best for determinate versus indeterminate varieties and what materials hold up over multiple seasons.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.umn.edu/vegetables/growing-tomatoes" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-olive-leaf.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Growing Tomatoes in Home Gardens</div>
+            <div class="resource-source">University of Minnesota Extension</div>
+            <div class="resource-desc">A thorough growing resource covering tomato variety types, transplanting, watering, fertilizing, support systems, pruning, and harvest. Includes a breakdown of determinate versus indeterminate growth habits and when each requires staking or caging.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://www.canr.msu.edu/news/smart-gardening-with-vegetables-101-growing-your-garden-tips" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Smart Gardening with Vegetables: Growing Tips</div>
+            <div class="resource-source">Michigan State University Extension</div>
+            <div class="resource-desc">Covers the three core early-season practices of watering, mulching, and staking, with specific guidance on which vegetable crops need vertical support and how to install it before the plant actually needs it.</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- CHAPTER NAV -->
+    <div class="chapter-nav">
+      <a href="chapter-13.html" class="nav-link prev">
+        <div class="nav-dir">← Previous</div>
+        <div class="nav-title">13 · Disease Management</div>
+      </a>
+      <a href="chapter-15.html" class="nav-btn">Next: Harvesting →</a>
+    </div>
+
+  </div>
+</main>
+</div>
+<footer class="sc-footer">
+  <div class="sc-footer-in">
+    <div>
+      <h4>Sprout Chaser</h4>
+      <p>Food sovereignty through education, homesteading resources and seasonal seedlings. Take control of what you eat and where it comes from.</p>
+    </div>
+    <div>
+      <h4>The Gardener’s Playbook</h4>
+      <ul><li><a href="../playbook/chapter-01.html">Part 1 · Plan</a></li><li><a href="../playbook/chapter-05.html">Part 2 · Prepare</a></li><li><a href="../playbook/chapter-08.html">Part 3 · Plant</a></li><li><a href="../playbook/chapter-12.html">Part 4 · Tend</a></li><li><a href="../playbook/chapter-15.html">Part 5 · Harvest and Renew</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../playbook/index.html">Playbook home</a></li>
+        <li><a href="../playbook/index.html#contents">All chapters</a></li>
+        <li><a href="../plants/index.html">All plant profiles</a></li>
+        <li><a href="../planner/index.html">The Garden Heaux Planner</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+        <li><a href="../index.html#about">About Sprout Chaser</a></li>
+      </ul>
+    </div>
+    <div class="sc-footer-base">
+      <span>Sprout Chaser is part of The Coterie Nexus.</span>
+      <span>Grown in Long Beach, California.</span>
+    </div>
+  </div>
+</footer>
+<script>{const d=document.getElementById("toc");if(d&&matchMedia("(max-width:1020px)").matches)d.open=false;}</script>
+
+
+</body>
+</html>

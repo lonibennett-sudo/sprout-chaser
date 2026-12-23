@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 17: Working With Nature — The Gardener’s Playbook | Sprout Chaser</title>
+<meta name="claude:search" content="Chapter 17 of the Sprout Chaser Gardener’s Playbook, Working With Nature. A wide reading page with a chapter sidebar, checklist, trusted resources and previous and next chapter links.">
+<style>
+:root {
+  --bf: #283618;
+  --ol: #606C38;
+  --cw: #BC6C25;
+  --sc: #DDA15E;
+  --pb: #171009;
+  --cream: #FAF6EE;
+  --warm: #F5EFE3;
+  --light-ol: #EDF0E4;
+  --light-cw: #FDF3E7;
+  --border: rgba(40,54,24,0.13);
+  --border-med: rgba(40,54,24,0.22);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--cream); font-family: 'Geologica', sans-serif; color: var(--pb); }
+
+.site-nav { background: var(--cream); border-bottom: 1px solid var(--border); padding: 0 2.5rem; position: sticky; top: 0; z-index: 50; }
+.nav-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 48px; }
+.nav-brand { font-family: 'Life Savers', cursive; font-weight: 800; font-size: 1rem; color: var(--bf); text-decoration: none; letter-spacing: .02em; }
+.nav-right { display: flex; align-items: center; gap: 1.5rem; }
+.nav-chapter { font-size: 0.72rem; color: var(--ol); font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
+.nav-progress { display: flex; gap: 3px; }
+.prog-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border-med); }
+.prog-dot.done { background: var(--bf); }
+.prog-dot.active { background: var(--ol); }
+
+.chapter-wrap { max-width: 780px; margin: 0 auto; padding: 0 2.5rem; }
+.opener { padding: 4rem 0 0; border-bottom: 1px solid var(--border); margin-bottom: 3.5rem; }
+.opener-eyebrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+.eyebrow-rule { width: 32px; height: 2px; background: var(--cw); }
+.eyebrow-text { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cw); font-weight: 600; }
+.chapter-title { font-family: 'Life Savers', cursive; font-size: clamp(3rem, 8vw, 4.5rem); font-weight: 800; color: var(--bf); line-height: 1.0; margin-bottom: 2rem; letter-spacing: .02em; }
+.chapter-title span { color: var(--ol); }
+.opener-deck { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding-bottom: 3rem; align-items: start; }
+.deck-lead { font-size: 1.15rem; line-height: 1.65; color: var(--bf); font-weight: 400; }
+.deck-lead strong { font-weight: 600; }
+.deck-right p { font-size: 0.9rem; line-height: 1.75; color: #4a3f2a; font-weight: 300; }
+
+.img-placeholder { background: var(--light-ol); border: 1px dashed var(--border-med); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; color: var(--ol); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+
+.body-content { padding-bottom: 3rem; }
+.section-head { display: flex; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; margin-top: 3rem; }
+.section-head:first-child { margin-top: 0; }
+.section-num-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; white-space: nowrap; padding-top: 0.3rem; }
+.section-head h2 { font-family: 'Life Savers', cursive; font-size: 1.6rem; font-weight: 700; color: var(--bf); line-height: 1.15; letter-spacing: .02em; }
+
+.prose { font-size: 0.95rem; line-height: 1.85; color: #2e2718; font-weight: 300; margin-bottom: 1.1rem; }
+.prose strong { color: var(--bf); font-weight: 600; }
+.prose em { color: var(--ol); font-style: italic; }
+
+.pull-quote { border-left: 3px solid var(--cw); margin: 2rem 0; padding: 0.5rem 0 0.5rem 1.75rem; }
+.pull-quote p { font-family: 'Life Savers', cursive; font-size: 1.35rem; font-weight: 700; color: var(--bf); line-height: 1.35; letter-spacing: .02em; }
+.pull-quote cite { display: block; font-family: 'Geologica', sans-serif; font-size: 0.72rem; color: var(--cw); font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; margin-top: 0.6rem; font-style: normal; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin: 2rem 0; }
+.two-col .img-placeholder { height: 200px; }
+
+.field-note { background: var(--light-cw); border-left: 3px solid var(--sc); padding: 0.9rem 1.2rem; margin: 1.5rem 0; border-radius: 0 6px 6px 0; }
+.field-note-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cw); font-weight: 600; margin-bottom: 0.35rem; }
+.field-note p { font-size: 0.85rem; line-height: 1.65; color: #3a2e1a; font-weight: 400; }
+
+.s-rule { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+/* CLOSING SECTION */
+.closing-block {
+  background: var(--bf);
+  border-radius: 16px;
+  padding: 2.5rem 2.5rem 2rem;
+  margin: 3rem 0;
+}
+.closing-block .closing-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sc);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.closing-block h3 {
+  font-family: 'Life Savers', cursive;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 1rem;
+  line-height: 1.2; letter-spacing: .02em; }
+.closing-block p {
+  font-size: 0.92rem;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.72);
+  font-weight: 300;
+  margin-bottom: 0.9rem;
+}
+
+.chapter-checklist { margin: 3rem 0 0; padding: 2rem 0 0; border-top: 1px solid var(--border); }
+.checklist-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ol); font-weight: 600; margin-bottom: 1.25rem; }
+.checklist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 2rem; }
+.check-item { display: flex; align-items: center; gap: 0.75rem; font-size: 0.875rem; color: #2e2718; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+.check-box { width: 16px; height: 16px; border: 1.5px solid var(--border-med); border-radius: 3px; flex-shrink: 0; }
+
+.community-resources { margin-top: 3rem; padding-top: 2.5rem; border-top: 2px solid var(--border-med); }
+.cr-eyebrow { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; margin-bottom: 0.4rem; }
+.cr-title { font-family: 'Life Savers', cursive; font-size: 1.4rem; font-weight: 700; color: var(--bf); margin-bottom: 0.6rem; letter-spacing: .02em; }
+.cr-intro { font-size: 0.88rem; color: #4a3f2a; font-weight: 300; line-height: 1.7; margin-bottom: 1.75rem; max-width: 560px; }
+.resource-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.resource-item { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; transition: border-color 0.15s; }
+.resource-item:hover { border-color: var(--ol); }
+.resource-icon { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; background: var(--light-ol); }
+.resource-type { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--cw); margin-bottom: 0.2rem; }
+.resource-name { font-weight: 600; font-size: 0.88rem; color: var(--bf); margin-bottom: 0.2rem; line-height: 1.3; }
+.resource-source { font-size: 0.75rem; color: var(--ol); font-weight: 500; margin-bottom: 0.25rem; }
+.resource-desc { font-size: 0.8rem; color: #5a4e38; line-height: 1.55; font-weight: 300; }
+
+.chapter-nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0 4rem; border-top: 1px solid var(--border); margin-top: 2.5rem; }
+.nav-link { text-decoration: none; }
+.nav-link.prev { opacity: 0.5; }
+.nav-dir { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ol); font-weight: 600; margin-bottom: 0.3rem; }
+.nav-title { font-family: 'Life Savers', cursive; font-size: 1rem; font-weight: 700; color: var(--bf); letter-spacing: .02em; }
+.nav-btn { background: var(--ol); color: #fff; border: none; border-radius: 6px; padding: 0.65rem 1.4rem; font-family: 'Geologica', sans-serif; font-size: 0.82rem; font-weight: 500; cursor: pointer; letter-spacing: 0.03em; text-decoration: none; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<header class="sc-header">
+  <div class="sc-header-in">
+    <a class="sc-logo" href="../index.html"><img src="../assets/img/logo-primary.png" alt="Sprout Chaser home"></a>
+    <nav class="sc-menu" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../playbook/index.html" aria-current="page">The Gardener’s Playbook</a>
+      <a href="../plants/index.html">Plant Profiles</a>
+      <a href="../planner/index.html">Planner</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../index.html#about">About</a>
+      <a class="sc-btn" href="../playbook/chapter-01.html">Start Growing →</a>
+    </nav>
+  </div>
+  <div class="sc-progress" aria-hidden="true"><span style="width:100.0%"></span></div>
+</header>
+
+<div class="guide-layout"><aside class="guide-toc" aria-label="Playbook chapters"><details open id="toc"><summary>The Gardener’s Playbook</summary><a class="toc-cover" href="index.html">← Playbook home</a><div class="toc-part"><p class="toc-part-name">Part 1 · Plan</p><ol><li><a href="chapter-01.html"><span>01</span>Choosing Your Location</a></li><li><a href="chapter-02.html"><span>02</span>Sizing Your Garden</a></li><li><a href="chapter-03.html"><span>03</span>Selecting What to Grow</a></li><li><a href="chapter-04.html"><span>04</span>Planning and Planting Strategy</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 2 · Prepare</p><ol><li><a href="chapter-05.html"><span>05</span>Soil</a></li><li><a href="chapter-06.html"><span>06</span>Preparing the Area</a></li><li><a href="chapter-07.html"><span>07</span>Pest-Proofing Before You Plant</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 3 · Plant</p><ol><li><a href="chapter-08.html"><span>08</span>Seeds</a></li><li><a href="chapter-09.html"><span>09</span>Starting Seeds Indoors</a></li><li><a href="chapter-10.html"><span>10</span>Direct Sowing and Transplanting</a></li><li><a href="chapter-11.html"><span>11</span>Watering</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 4 · Tend</p><ol><li><a href="chapter-12.html"><span>12</span>Maintenance and Pest Management</a></li><li><a href="chapter-13.html"><span>13</span>Disease Management</a></li><li><a href="chapter-14.html"><span>14</span>Supporting Your Plants</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 5 · Harvest and Renew</p><ol><li><a href="chapter-15.html"><span>15</span>Harvesting</a></li><li><a href="chapter-16.html"><span>16</span>Saving Seed and Prepping for Next Year</a></li><li><a href="chapter-17.html" aria-current="page"><span>17</span>Working With Nature</a></li></ol></div></details></aside><main class="chapter-wrap">
+
+  <div class="opener">
+    <div class="opener-eyebrow">
+      <div class="eyebrow-rule"></div>
+      <span class="eyebrow-text">Chapter 17 · The Gardener’s Playbook</span><span class="part-tag">Part 5 · Harvest and Renew</span>
+    </div>
+    <h1 class="chapter-title">Working <span>With Nature</span></h1>
+    <div class="opener-deck">
+      <p class="deck-lead">
+        Every practice covered in this playbook points toward the same underlying idea: a garden works better when it is designed to move with natural systems rather than against them.
+      </p>
+      <div class="deck-right">
+        <p>This final chapter is about the longer arc of growing food. It covers permaculture thinking, the food forest as an organizing model, and what it looks like when a garden becomes something that gives back to everything living in it, not just the people tending it.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-content">
+
+    <div class="section-head">
+      <span class="section-num-label">01</span>
+      <h2>Permaculture as a starting point</h2>
+    </div>
+
+    <div class="two-col pb-fill">
+      <div>
+        <p class="prose">Permaculture is a design approach built around observing how natural systems function and then applying those patterns to how people grow food and manage land. The word itself comes from "permanent agriculture," though the principles extend beyond any single growing season or method.</p>
+        <p class="prose">At its core, permaculture asks a simple question: can the garden do more work on its own? Companion planting, perennial systems, mulching, composting, and thoughtful site design are all ways of reducing how much external input the garden requires over time. Each season a garden runs on these principles, it tends to need slightly less intervention than the season before.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-24.jpg" alt="Layers of beans, corn and trees growing together" loading="lazy" style="object-position: center 55%;">
+        <figcaption>Photo by <a href="https://pixabay.com/photos/agroforestry-agriculture-syntropic-6049503/">Bruttos</a> on Pixabay</figcaption>
+      </figure>
+    </div>
+
+    <div class="pull-quote">
+      <p>"Permaculture is a philosophy of working with, rather than against nature; of protracted and thoughtful observation rather than protracted and thoughtless labor."</p>
+      <cite>Bill Mollison, Permaculture: A Designers' Manual, 1988</cite>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">02</span>
+      <h2>Annual beds within a perennial framework</h2>
+    </div>
+
+    <p class="prose">Most home food gardens are built primarily around annual crops: tomatoes, peppers, cucumbers, greens. These crops need to be replanted each year and they require more active management than perennials. They are also, for most growers, the most immediately rewarding things to grow because the return comes quickly.</p>
+
+    <p class="prose">Perennial crops work differently. Fruit trees, berry bushes, asparagus, and rhubarb take years to establish but then continue producing with minimal replanting effort. A strawberry patch planted in year one starts bearing the next year and, with renovation after each harvest, stays productive for three to five years. An apple tree planted now may take two to eight years to start bearing, depending on its rootstock, but it will keep producing for many years after that.</p>
+
+    <p class="prose">A garden that incorporates both works well over a long time. The annuals provide immediate return. The perennials build yield over the years and form a stable backbone that gives the garden structure through every season. Adding one or two perennials each year, without waiting for a grand plan, is a practical way to start building that layer.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">03</span>
+      <h2>The food forest model</h2>
+    </div>
+
+    <p class="prose">A food forest is a planting system that mimics the structure of a natural forest, with multiple layers of food-producing plants occupying different vertical zones. Tall fruit or nut trees form the canopy. Smaller trees and large shrubs fill the understory. Berry bushes and herbs occupy the mid-level. Ground covers and root crops fill in below.</p>
+
+    <p class="prose">The point of stacking layers vertically is that each layer occupies a different niche in terms of light, root depth, and moisture requirements. Plants that work well together at different heights can share a space that no single-layer monoculture would use as efficiently. Over time, the system develops its own fertility cycle as leaf litter, fallen fruit, and plant decomposition feed the soil biology that supports the whole garden.</p>
+
+    <p class="prose">A food forest does not need to be large or elaborate to be functional. A single fruit tree underplanted with berry bushes and ground-covering herbs, with a raised vegetable bed nearby, already embodies the principle. The scale is less important than the thinking behind it.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">04</span>
+      <h2>A garden for every living thing</h2>
+    </div>
+
+    <p class="prose">A garden built on permaculture principles tends to attract more life than one managed conventionally. Birds move through looking for insects. Beneficial insects nest in undisturbed ground cover and shelter in flowering plants. Worms populate soil that is regularly amended with organic matter. Fungi extend through the root zone, passing nutrients between plants in ways that are still being studied.</p>
+
+    <p class="prose">This kind of biological richness is not just pleasant to observe. It is functional. A garden with a diverse population of insects has built-in pest regulation. A garden with healthy fungal networks in the soil has plants with access to a wider range of nutrients. A garden with birds cycling through regularly has fewer caterpillar problems. The whole system supports itself in ways that reduce how much the grower has to intervene.</p>
+
+    <div class="field-note">
+      <div class="field-note-label">On tidiness</div>
+      <p>A garden managed purely for neatness tends to strip away the habitat features that beneficial insects and birds depend on. Some leaf litter, some standing seed heads, some undisturbed mulch around the base of permanent plantings, all of these support the biology that makes a garden function well. The goal is a garden that is tidy enough to be productive, not so tidy that it becomes sterile.</p>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">05</span>
+      <h2>The cyclical mindset</h2>
+    </div>
+
+    <p class="prose">Every growing season ends and another one begins. Seeds saved this year become plants next year. Compost built from this season's plant material feeds next season's beds. A perennial planted now produces fruit for years to come. The garden keeps moving forward regardless of whether any individual season goes perfectly.</p>
+
+    <p class="prose">This cyclical quality is one of the things that makes growing food rewarding over a long time. A single season has its wins and its failures. Across many seasons, the wins accumulate and the failures become useful information. The garden that has been tended for ten years by someone paying attention is a fundamentally different thing than the same garden in year one. It has better soil, more established perennials, a clearer map of what works where, and a grower who knows it well.</p>
+
+    <p class="prose">Getting to that point is simply a matter of starting and continuing. Every season of growing food is both the result of the previous one and the foundation of the next. That is worth starting now, wherever you are and with whatever space you have.</p>
+
+    <!-- CLOSING BLOCK -->
+    <div class="closing-block">
+      <div class="closing-label">The Gardener’s Playbook</div>
+      <h3>You have reached the end of the playbook.</h3>
+      <p>Take what is useful. Come back to what you need when you need it. And if only a handful of ideas from this playbook actually improve what you are growing, it will have been worth the time it took to read.</p>
+    </div>
+
+    <!-- COMMUNITY RESOURCES -->
+    <div class="community-resources">
+      <div class="cr-eyebrow">Further reading</div>
+      <div class="cr-title">Community Resources</div>
+      <p class="cr-intro">Verified resources on permaculture, food forest design, composting, and thinking about your garden as a long-term system.</p>
+
+      <div class="resource-list">
+
+        <a class="resource-item" href="https://extension.umn.edu/agroforestry/planting-community-food-forest" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Planting a Community Food Forest</div>
+            <div class="resource-source">University of Minnesota Extension</div>
+            <div class="resource-desc">An introduction to food forest design covering the multi-layer planting model, suitable perennial crops, how to establish a food forest on public or private land, and further reading on permaculture-based approaches to growing food.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.umd.edu/resource/how-make-compost-home" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">How to Make Compost at Home</div>
+            <div class="resource-source">University of Maryland Extension</div>
+            <div class="resource-desc">A comprehensive resource to home composting covering cool and hot methods, what to compost, carbon to nitrogen ratios, troubleshooting, and how finished compost is used to build soil fertility over multiple seasons.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://rodaleinstitute.org/why-organic/organic-farming-practices/soil-health/" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-olive-leaf.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Soil Health and Why It Matters</div>
+            <div class="resource-source">Rodale Institute</div>
+            <div class="resource-desc">An overview of the soil biology that underpins a healthy, productive garden. Covers organic matter, microbial communities, and the long-term benefits of working with soil biology rather than bypassing it with synthetic inputs.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://www.seedsavers.org" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Organization</div>
+            <div class="resource-name">Seed Savers Exchange</div>
+            <div class="resource-source">Seed Savers Exchange</div>
+            <div class="resource-desc">The leading nonprofit dedicated to preserving heirloom and open-pollinated seed varieties. Their catalog, seed swap platform, and growing resources are among the most useful resources available for anyone committed to growing food from seed over the long term.</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- CHAPTER NAV -->
+    <div class="chapter-nav">
+      <a href="chapter-16.html" class="nav-link prev">
+        <div class="nav-dir">← Previous</div>
+        <div class="nav-title">16 · Saving Seed and Prepping for Next Year</div>
+      </a>
+      <a href="index.html" class="nav-btn">Back to Playbook Home →</a>
+    </div>
+
+  </div>
+</main>
+</div>
+<footer class="sc-footer">
+  <div class="sc-footer-in">
+    <div>
+      <h4>Sprout Chaser</h4>
+      <p>Food sovereignty through education, homesteading resources and seasonal seedlings. Take control of what you eat and where it comes from.</p>
+    </div>
+    <div>
+      <h4>The Gardener’s Playbook</h4>
+      <ul><li><a href="../playbook/chapter-01.html">Part 1 · Plan</a></li><li><a href="../playbook/chapter-05.html">Part 2 · Prepare</a></li><li><a href="../playbook/chapter-08.html">Part 3 · Plant</a></li><li><a href="../playbook/chapter-12.html">Part 4 · Tend</a></li><li><a href="../playbook/chapter-15.html">Part 5 · Harvest and Renew</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../playbook/index.html">Playbook home</a></li>
+        <li><a href="../playbook/index.html#contents">All chapters</a></li>
+        <li><a href="../plants/index.html">All plant profiles</a></li>
+        <li><a href="../planner/index.html">The Garden Heaux Planner</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+        <li><a href="../index.html#about">About Sprout Chaser</a></li>
+      </ul>
+    </div>
+    <div class="sc-footer-base">
+      <span>Sprout Chaser is part of The Coterie Nexus.</span>
+      <span>Grown in Long Beach, California.</span>
+    </div>
+  </div>
+</footer>
+<script>{const d=document.getElementById("toc");if(d&&matchMedia("(max-width:1020px)").matches)d.open=false;}</script>
+
+
+</body>
+</html>

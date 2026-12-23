@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 04: Planning and Planting Strategy — The Gardener’s Playbook | Sprout Chaser</title>
+<meta name="claude:search" content="Chapter 4 of the Sprout Chaser Gardener’s Playbook, Planning and Planting Strategy. A wide reading page with a chapter sidebar, checklist, trusted resources and previous and next chapter links.">
+<style>
+:root {
+  --bf: #283618;
+  --ol: #606C38;
+  --cw: #BC6C25;
+  --sc: #DDA15E;
+  --pb: #171009;
+  --cream: #FAF6EE;
+  --warm: #F5EFE3;
+  --light-ol: #EDF0E4;
+  --light-cw: #FDF3E7;
+  --border: rgba(40,54,24,0.13);
+  --border-med: rgba(40,54,24,0.22);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--cream);
+  font-family: 'Geologica', sans-serif;
+  color: var(--pb);
+}
+.site-nav {
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.nav-inner {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+}
+.nav-brand {
+  font-family: 'Life Savers', cursive;
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--bf);
+  text-decoration: none; letter-spacing: .02em; }
+.nav-right { display: flex; align-items: center; gap: 1.5rem; }
+.nav-chapter {
+  font-size: 0.72rem;
+  color: var(--ol);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.nav-progress { display: flex; gap: 3px; }
+.prog-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border-med); }
+.prog-dot.done { background: var(--bf); }
+.prog-dot.active { background: var(--ol); }
+
+.chapter-wrap { max-width: 780px; margin: 0 auto; padding: 0 2.5rem; }
+
+.opener { padding: 4rem 0 0; border-bottom: 1px solid var(--border); margin-bottom: 3.5rem; }
+.opener-eyebrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+.eyebrow-rule { width: 32px; height: 2px; background: var(--cw); }
+.eyebrow-text { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cw); font-weight: 600; }
+.chapter-title {
+  font-family: 'Life Savers', cursive;
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  font-weight: 800;
+  color: var(--bf);
+  line-height: 1.0;
+  margin-bottom: 2rem; letter-spacing: .02em; }
+.chapter-title span { color: var(--ol); }
+.opener-deck { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding-bottom: 3rem; align-items: start; }
+.deck-lead { font-size: 1.15rem; line-height: 1.65; color: var(--bf); font-weight: 400; }
+.deck-lead strong { font-weight: 600; }
+.deck-right p { font-size: 0.9rem; line-height: 1.75; color: #4a3f2a; font-weight: 300; }
+
+.img-placeholder {
+  background: var(--light-ol);
+  border: 1px dashed var(--border-med);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--ol);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.body-content { padding-bottom: 3rem; }
+
+.section-head { display: flex; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; margin-top: 3rem; }
+.section-head:first-child { margin-top: 0; }
+.section-num-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; white-space: nowrap; padding-top: 0.3rem; }
+.section-head h2 { font-family: 'Life Savers', cursive; font-size: 1.6rem; font-weight: 700; color: var(--bf); line-height: 1.15; letter-spacing: .02em; }
+
+.prose { font-size: 0.95rem; line-height: 1.85; color: #2e2718; font-weight: 300; margin-bottom: 1.1rem; }
+.prose strong { color: var(--bf); font-weight: 600; }
+.prose em { color: var(--ol); font-style: italic; }
+
+.pull-quote { border-left: 3px solid var(--cw); margin: 2rem 0; padding: 0.5rem 0 0.5rem 1.75rem; }
+.pull-quote p { font-family: 'Life Savers', cursive; font-size: 1.35rem; font-weight: 700; color: var(--bf); line-height: 1.35; letter-spacing: .02em; }
+.pull-quote cite { display: block; font-family: 'Geologica', sans-serif; font-size: 0.72rem; color: var(--cw); font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; margin-top: 0.6rem; font-style: normal; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin: 2rem 0; }
+.two-col .img-placeholder { height: 200px; }
+
+.field-note { background: var(--light-cw); border-left: 3px solid var(--sc); padding: 0.9rem 1.2rem; margin: 1.5rem 0; border-radius: 0 6px 6px 0; }
+.field-note-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cw); font-weight: 600; margin-bottom: 0.35rem; }
+.field-note p { font-size: 0.85rem; line-height: 1.65; color: #3a2e1a; font-weight: 400; }
+
+.s-rule { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+.chapter-checklist { margin: 3rem 0 0; padding: 2rem 0 0; border-top: 1px solid var(--border); }
+.checklist-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ol); font-weight: 600; margin-bottom: 1.25rem; }
+.checklist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 2rem; }
+.check-item { display: flex; align-items: center; gap: 0.75rem; font-size: 0.875rem; color: #2e2718; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+.check-box { width: 16px; height: 16px; border: 1.5px solid var(--border-med); border-radius: 3px; flex-shrink: 0; }
+
+.community-resources { margin-top: 3rem; padding-top: 2.5rem; border-top: 2px solid var(--border-med); }
+.cr-eyebrow { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cw); font-weight: 600; margin-bottom: 0.4rem; }
+.cr-title { font-family: 'Life Savers', cursive; font-size: 1.4rem; font-weight: 700; color: var(--bf); margin-bottom: 0.6rem; letter-spacing: .02em; }
+.cr-intro { font-size: 0.88rem; color: #4a3f2a; font-weight: 300; line-height: 1.7; margin-bottom: 1.75rem; max-width: 560px; }
+.resource-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.resource-item { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; transition: border-color 0.15s; }
+.resource-item:hover { border-color: var(--ol); }
+.resource-icon { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+.resource-icon.yt { background: #FFF0F0; }
+.resource-icon.blog { background: var(--light-ol); }
+.resource-type { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--cw); margin-bottom: 0.2rem; }
+.resource-name { font-weight: 600; font-size: 0.88rem; color: var(--bf); margin-bottom: 0.2rem; line-height: 1.3; }
+.resource-source { font-size: 0.75rem; color: var(--ol); font-weight: 500; margin-bottom: 0.25rem; }
+.resource-desc { font-size: 0.8rem; color: #5a4e38; line-height: 1.55; font-weight: 300; }
+
+.chapter-nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0 4rem; border-top: 1px solid var(--border); margin-top: 2.5rem; }
+.nav-link { text-decoration: none; }
+.nav-link.prev { opacity: 0.5; }
+.nav-dir { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ol); font-weight: 600; margin-bottom: 0.3rem; }
+.nav-title { font-family: 'Life Savers', cursive; font-size: 1rem; font-weight: 700; color: var(--bf); letter-spacing: .02em; }
+.nav-btn { background: var(--bf); color: #fff; border: none; border-radius: 6px; padding: 0.65rem 1.4rem; font-family: 'Geologica', sans-serif; font-size: 0.82rem; font-weight: 500; cursor: pointer; letter-spacing: 0.03em; text-decoration: none; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<header class="sc-header">
+  <div class="sc-header-in">
+    <a class="sc-logo" href="../index.html"><img src="../assets/img/logo-primary.png" alt="Sprout Chaser home"></a>
+    <nav class="sc-menu" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../playbook/index.html" aria-current="page">The Gardener’s Playbook</a>
+      <a href="../plants/index.html">Plant Profiles</a>
+      <a href="../planner/index.html">Planner</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../index.html#about">About</a>
+      <a class="sc-btn" href="../playbook/chapter-01.html">Start Growing →</a>
+    </nav>
+  </div>
+  <div class="sc-progress" aria-hidden="true"><span style="width:23.5%"></span></div>
+</header>
+
+<div class="guide-layout"><aside class="guide-toc" aria-label="Playbook chapters"><details open id="toc"><summary>The Gardener’s Playbook</summary><a class="toc-cover" href="index.html">← Playbook home</a><div class="toc-part"><p class="toc-part-name">Part 1 · Plan</p><ol><li><a href="chapter-01.html"><span>01</span>Choosing Your Location</a></li><li><a href="chapter-02.html"><span>02</span>Sizing Your Garden</a></li><li><a href="chapter-03.html"><span>03</span>Selecting What to Grow</a></li><li><a href="chapter-04.html" aria-current="page"><span>04</span>Planning and Planting Strategy</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 2 · Prepare</p><ol><li><a href="chapter-05.html"><span>05</span>Soil</a></li><li><a href="chapter-06.html"><span>06</span>Preparing the Area</a></li><li><a href="chapter-07.html"><span>07</span>Pest-Proofing Before You Plant</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 3 · Plant</p><ol><li><a href="chapter-08.html"><span>08</span>Seeds</a></li><li><a href="chapter-09.html"><span>09</span>Starting Seeds Indoors</a></li><li><a href="chapter-10.html"><span>10</span>Direct Sowing and Transplanting</a></li><li><a href="chapter-11.html"><span>11</span>Watering</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 4 · Tend</p><ol><li><a href="chapter-12.html"><span>12</span>Maintenance and Pest Management</a></li><li><a href="chapter-13.html"><span>13</span>Disease Management</a></li><li><a href="chapter-14.html"><span>14</span>Supporting Your Plants</a></li></ol></div><div class="toc-part"><p class="toc-part-name">Part 5 · Harvest and Renew</p><ol><li><a href="chapter-15.html"><span>15</span>Harvesting</a></li><li><a href="chapter-16.html"><span>16</span>Saving Seed and Prepping for Next Year</a></li><li><a href="chapter-17.html"><span>17</span>Working With Nature</a></li></ol></div></details></aside><main class="chapter-wrap">
+
+  <div class="opener">
+    <div class="opener-eyebrow">
+      <div class="eyebrow-rule"></div>
+      <span class="eyebrow-text">Chapter 04 · The Gardener’s Playbook</span><span class="part-tag">Part 1 · Plan</span>
+    </div>
+    <h1 class="chapter-title">Planning and <span>Planting Strategy</span></h1>
+    <div class="opener-deck">
+      <p class="deck-lead">
+        A garden without a plan is one where you spend a lot of time reacting to problems. <strong>A garden with even a basic plan gives you a frame to make decisions from</strong> before things get complicated.
+      </p>
+      <div class="deck-right">
+        <p>This chapter covers the core planning tools that experienced gardeners rely on: square foot layout, succession planting, companion planting, timing variety selection, and the often-overlooked practice of thinking about the next season while you are still in the current one.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-content">
+
+    <div class="section-head">
+      <span class="section-num-label">01</span>
+      <h2>Plan the garden before you plant it</h2>
+    </div>
+
+    <p class="prose">A contractor does not show up to a build site and start framing walls without a blueprint. The house exists on paper before a single nail goes in. That same approach applies to a garden. Knowing what goes where before you start planting makes every step after it easier.</p>
+
+    <p class="prose">This does not mean your first-year plan needs to be elaborate. A rough sketch on paper showing which bed holds which crops is enough to get started. What matters is having something to refer to rather than making every decision in the moment while you are standing in the garden holding a trowel.</p>
+
+    <div class="field-note">
+      <div class="field-note-label">First year exception</div>
+      <p>If this is your first season, some improvisation is inevitable because you do not yet know what your space is capable of. A loose plan still beats no plan. And every decision you make this year is data you can use to build a better one next year.</p>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">02</span>
+      <h2>The square foot method</h2>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p class="prose">Square foot gardening is a layout method that breaks a raised bed down into individual one-foot sections, usually marked with string or stakes. Instead of thinking about how to fill a 4x8 bed all at once, you fill it one square foot at a time.</p>
+        <p class="prose">Each square foot holds a different crop according to that crop's spacing requirements. Carrots can be planted 16 to a square foot. Peppers take one square foot each. Lettuce fits around 4 per square foot. The method gives you a clear density guideline for every plant so nothing gets overcrowded or wasted.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-06.jpg" alt="A raised bed divided into a square-foot grid with string" loading="lazy" style="height: 210px; object-position: center 70%;">
+        <figcaption>Photo by <a href="https://www.flickr.com/photos/suburbandollar/4517233761/">Kyle @SuburbanDollar.com</a> on Flickr, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
+      </figure>
+    </div>
+
+    <p class="prose">The real value of the method is psychological as much as spatial. A 4x8 bed with 32 squares to fill is a manageable puzzle. An empty bed with no framework is just an open question. Working square by square removes the paralysis that stops a lot of beginning gardeners before they even get started.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">03</span>
+      <h2>Succession planting</h2>
+    </div>
+
+    <p class="prose">Planting all of your lettuce at once means all of your lettuce is ready at once. You end up with more than you can use in a short window and then nothing for weeks. Succession planting solves this by staggering when you put crops in the ground.</p>
+
+    <p class="prose">The approach is straightforward: plant a round of lettuce, wait two weeks, plant another round. The first planting matures first, you harvest it over a couple of weeks, and the second round is coming in right as the first runs out. Repeat through the season and you get a continuous harvest rather than a glut followed by a gap.</p>
+
+    <p class="prose"><strong>Succession planting works for almost any quick-maturing crop</strong>: lettuce, radishes, arugula, cilantro, beans, and spinach all benefit from this approach. For longer-season crops like tomatoes and peppers, a single planting is usually enough since they produce over a long window on their own.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">04</span>
+      <h2>Stagger timing through variety selection</h2>
+    </div>
+
+    <p class="prose">Another way to spread out your harvest is to plant varieties that mature at different rates, even when they go in the ground on the same day. Potatoes are a good example. Most varieties mature in about 90 to 120 days, with early-season types at the short end of that range and late-season types at the long end. Plant all three at the same time and you have a staggered harvest built in without having to do multiple plantings.</p>
+
+    <p class="prose">The same logic applies to lettuce. One variety might be ready in 40 days, another in 55. Planted together on the same day, they give you two separate harvest windows from one planting effort. <em>Using variety timing as a planning tool</em> is one of the more underrated strategies available to a home gardener.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">05</span>
+      <h2>Companion planting</h2>
+    </div>
+
+    <div class="two-col pb-fill">
+      <div>
+        <p class="prose">Some plants grow better when placed near certain others. Some actively suppress the growth of their neighbors. Companion planting is the practice of using these relationships intentionally when deciding what to put where.</p>
+        <p class="prose">Common pairings include basil and tomatoes, carrots and tomatoes, and marigolds planted throughout the bed, which research shows deter some pests but not others. Beans and onions are traditionally said to be a poor pair, though little research backs this up. Borage is worth mentioning as a general-purpose companion, a flowering herb that attracts beneficial insects and is said to improve the flavor of crops growing nearby.</p>
+      </div>
+      <figure class="pb-photo">
+        <img src="../assets/img/playbook/spot-07.jpg" alt="Basil planted at the base of a young tomato plant" loading="lazy" style="object-position: center 55%;">
+        <figcaption>Photo by <a href="https://www.pexels.com/photo/lush-vegetable-garden-with-tomato-and-basil-plants-32335233/">Letícia Alvares</a> on Pexels</figcaption>
+      </figure>
+    </div>
+
+    <p class="prose">A good starting reference for this topic is the book <em>Carrots Love Tomatoes</em> by Louise Riotte, which covers companion planting relationships in practical, accessible terms. You do not need to memorize every combination before you start planting. Learning a handful of pairings relevant to your own plant list is enough for year one.</p>
+
+    <div class="pull-quote">
+      <p>"In every walk with nature, one receives far more than he seeks."</p>
+      <cite>John Muir</cite>
+    </div>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">06</span>
+      <h2>Plant a quick crop before your main crop goes in</h2>
+    </div>
+
+    <p class="prose">Most warm-season crops like peppers and tomatoes do not go into the ground until late spring. That means the bed sits empty for weeks during early spring when perfectly good growing conditions exist. Filling that window with a fast crop is one of the simplest ways to get more production from the same space.</p>
+
+    <p class="prose">Radishes are ideal for this. They mature in as little as 25 days, which means you can plant them in early spring, harvest them before your peppers are ready to go in, and effectively get two crops from one square foot over the course of the season. With some planning, it is possible to fit three rounds of production into a single bed section across the full growing year.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">07</span>
+      <h2>Think about the next season while you are in this one</h2>
+    </div>
+
+    <p class="prose">When summer harvests are coming in and the garden is at peak production, it is easy to feel like the work is done. That feeling is a signal to start planning for fall. Cool-season crops like kale, tatsoi, and Asian greens need to go in the ground while summer is still active if you want them ready before temperatures drop.</p>
+
+    <p class="prose">Kale in particular is worth singling out. Certain varieties, including Red Russian and White Russian, can grow through an entire winter without any protection in moderate climates, providing fresh food well into the cold months. Getting them in the ground in late summer is the only way to take advantage of that.</p>
+
+    <p class="prose">Season extension tools like row covers and low hoop tunnels can stretch your productive window even further, protecting cold-sensitive crops from early frosts and letting you harvest weeks later than you otherwise would. These are simple, low-cost additions that pay off significantly.</p>
+
+    <hr class="s-rule">
+
+    <div class="section-head">
+      <span class="section-num-label">08</span>
+      <h2>Journal everything</h2>
+    </div>
+
+    <p class="prose">A garden journal is the most valuable planning tool you have, and it gets more useful every year you maintain it. What varieties you planted, when they went in, what problems showed up, what worked and what did not. All of it is information you can use to make better decisions next season.</p>
+
+    <p class="prose">The format does not matter. A notes app on your phone works as well as a dedicated notebook. What matters is consistency. The gardener who has been journaling for five years has an irreplaceable reference document specific to their own soil, their own microclimate, and their own growing style. That knowledge cannot be found in any book or video.</p>
+
+    <!-- CHECKLIST -->
+    <div class="chapter-checklist">
+      <div class="checklist-label">Chapter 04 planning checklist</div>
+      <div class="checklist-grid">
+        <div class="check-item"><div class="check-box"></div>Garden layout sketched before planting begins</div>
+        <div class="check-item"><div class="check-box"></div>Square foot method applied to bed layout</div>
+        <div class="check-item"><div class="check-box"></div>Succession planting schedule set for quick crops</div>
+        <div class="check-item"><div class="check-box"></div>Timing varieties selected to stagger harvest</div>
+        <div class="check-item"><div class="check-box"></div>Companion planting pairs identified for your plant list</div>
+        <div class="check-item"><div class="check-box"></div>Early spring quick crop planned before main crops go in</div>
+        <div class="check-item"><div class="check-box"></div>Fall and winter crops identified and scheduled</div>
+        <div class="check-item"><div class="check-box"></div>Row covers or hoop tunnel on hand for season extension</div>
+        <div class="check-item"><div class="check-box"></div>Journal started or already in use</div>
+      </div>
+    </div>
+
+    <!-- COMMUNITY RESOURCES -->
+    <div class="community-resources">
+      <div class="cr-eyebrow">Further reading</div>
+      <div class="cr-title">Community Resources</div>
+      <p class="cr-intro">Resources on square foot gardening, succession planting, and companion planting to help you put this chapter into practice.</p>
+
+      <div class="resource-list">
+
+        <a class="resource-item" href="https://www.squarefootgardening.org" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-olive-leaf.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Website</div>
+            <div class="resource-name">Square Foot Gardening Foundation</div>
+            <div class="resource-source">Square Foot Gardening Foundation</div>
+            <div class="resource-desc">The official home of the square foot gardening method, with plant spacing charts, layout tools, and resources for getting started in a raised bed.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://yardandgarden.extension.iastate.edu/how-to/watering-home-vegetable-garden" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-copperwood.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Watering the Home Vegetable Garden</div>
+            <div class="resource-source">Iowa State University Extension</div>
+            <div class="resource-desc">Covers deep versus shallow watering, timing, mulch, and how consistent moisture affects plant health and productivity through the season.</div>
+          </div>
+        </a>
+
+        <a class="resource-item" href="https://extension.umd.edu/resource/sowing-vegetable-seeds-garden" target="_blank" rel="noopener">
+          <img class="resource-seed" src="../assets/img/seedlings/seedling-black-forest.png" alt="" aria-hidden="true">
+          <div>
+            <div class="resource-type">Article</div>
+            <div class="resource-name">Sowing Vegetable Seeds in the Garden</div>
+            <div class="resource-source">University of Maryland Extension</div>
+            <div class="resource-desc">Covers direct sowing techniques, soil temperature, succession planting, and which crops to start in the ground versus indoors. Useful for planning out the full season.</div>
+          </div>
+        </a>
+
+        </div>
+    </div>
+
+    <!-- CHAPTER NAV -->
+    <div class="chapter-nav">
+      <a href="chapter-03.html" class="nav-link prev">
+        <div class="nav-dir">← Previous</div>
+        <div class="nav-title">03 · Selecting What to Grow</div>
+      </a>
+      <a href="chapter-05.html" class="nav-btn">Next: Soil →</a>
+    </div>
+
+  </div>
+</main>
+</div>
+<footer class="sc-footer">
+  <div class="sc-footer-in">
+    <div>
+      <h4>Sprout Chaser</h4>
+      <p>Food sovereignty through education, homesteading resources and seasonal seedlings. Take control of what you eat and where it comes from.</p>
+    </div>
+    <div>
+      <h4>The Gardener’s Playbook</h4>
+      <ul><li><a href="../playbook/chapter-01.html">Part 1 · Plan</a></li><li><a href="../playbook/chapter-05.html">Part 2 · Prepare</a></li><li><a href="../playbook/chapter-08.html">Part 3 · Plant</a></li><li><a href="../playbook/chapter-12.html">Part 4 · Tend</a></li><li><a href="../playbook/chapter-15.html">Part 5 · Harvest and Renew</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../playbook/index.html">Playbook home</a></li>
+        <li><a href="../playbook/index.html#contents">All chapters</a></li>
+        <li><a href="../plants/index.html">All plant profiles</a></li>
+        <li><a href="../planner/index.html">The Garden Heaux Planner</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+        <li><a href="../index.html#about">About Sprout Chaser</a></li>
+      </ul>
+    </div>
+    <div class="sc-footer-base">
+      <span>Sprout Chaser is part of The Coterie Nexus.</span>
+      <span>Grown in Long Beach, California.</span>
+    </div>
+  </div>
+</footer>
+<script>{const d=document.getElementById("toc");if(d&&matchMedia("(max-width:1020px)").matches)d.open=false;}</script>
+
+
+</body>
+</html>
