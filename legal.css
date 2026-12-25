@@ -1,0 +1,50 @@
+/* Sprout Chaser legal pages: Disclaimer, Privacy, Terms of Use.
+   Builds on the Plant Profile row layout in pages.css. */
+
+.lg-hero .bl-hero { align-items: end; row-gap: 14px; }
+.lg-hero .bl-hero h1 { grid-column: 1 / -1; font-size: clamp(48px, 6.5vw, 84px); }
+.lg-hero .bl-lede { grid-column: span 8; padding-bottom: 0; }
+.lg-updated { grid-column: span 4; justify-self: end; margin: 0; padding-bottom: 4px; font-size: 14px; color: var(--gray-700); }
+.lg-updated strong { color: var(--black-forest); font-weight: 600; }
+
+/* Switch between the three legal pages */
+.lg-tabs { background: #fff; border-bottom: 1px solid var(--black-forest-30); }
+.lg-tabs .wrap { display: flex; gap: 6px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+.lg-tabs a { padding: 9px 16px; border-radius: 9999px; font-size: 14.5px; font-weight: 500; color: var(--black-forest); text-decoration: none; }
+.lg-tabs a:hover { background: var(--black-forest-10); }
+.lg-tabs a[aria-current="page"] { background: var(--olive-leaf); color: var(--sunlit-clay-10); }
+
+/* The short version: one lifted panel */
+.lg-short { background: #fff; border: 1.5px solid var(--copperwood); border-radius: 12px; box-shadow: var(--shadow-md); padding: 26px 30px; }
+.lg-short ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.lg-short li { font-size: 15.5px; line-height: 1.6; color: #2b241a; padding-left: 30px; position: relative; }
+.lg-short li::before { content: ""; position: absolute; left: 0; top: 3px; width: 18px; height: 20px; background: url("../img/seedlings/seedling-olive-leaf.png") center / contain no-repeat; }
+.lg-short b { display: block; font-family: var(--font-brand); font-size: 20px; font-weight: 700; letter-spacing: .02em; color: var(--black-forest); margin-bottom: 4px; }
+
+/* Body copy */
+.pp-body .lg-list { margin: 14px 0 0; padding-left: 20px; }
+.pp-body .lg-list li { font-size: 16px; line-height: 1.7; color: #2b241a; }
+.pp-body .lg-list li + li { margin-top: 6px; }
+.pp-body a { color: var(--olive-leaf-110); text-underline-offset: 2px; }
+.pp-body a:hover { color: var(--copperwood); }
+.lg-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 48px; }
+.lg-two h3 { font-size: 22px; color: var(--black-forest); margin: 0 0 6px; }
+
+/* Poison help numbers */
+.lg-help { margin-top: 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--copperwood-10); border: 1px solid rgba(188,108,37,.30); border-bottom: 3px solid var(--copperwood); border-radius: 12px; box-shadow: var(--shadow-md); }
+.lg-help > div { padding: 22px 26px; }
+.lg-help > div:first-child { border-right: 1px solid rgba(188,108,37,.22); }
+.lg-help h3 { font-size: 20px; color: var(--copperwood-110); margin: 0 0 4px; }
+.lg-help .lg-phone { display: inline-block; font-size: 26px; font-weight: 700; color: var(--black-forest); text-decoration: none; letter-spacing: .01em; }
+.lg-help .lg-phone:hover { color: var(--copperwood); }
+.lg-help p { font-size: 15px !important; margin-top: 4px; }
+.lg-help .lg-911 { grid-column: 1 / -1; border-top: 1px solid rgba(188,108,37,.22); border-right: 0 !important; padding-top: 16px; padding-bottom: 18px; }
+.lg-help .lg-911 p { margin: 0; font-weight: 600; color: var(--black-forest); }
+
+
+
+@media (max-width: 900px) {
+  .lg-short ul, .lg-two, .lg-help { grid-template-columns: minmax(0, 1fr); }
+  .lg-help > div:first-child { border-right: 0; border-bottom: 1px solid rgba(188,108,37,.22); }
+  .lg-hero .bl-lede, .lg-updated { grid-column: 1 / -1; justify-self: start; }
+}
