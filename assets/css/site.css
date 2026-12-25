@@ -147,3 +147,13 @@ h1 { letter-spacing: .03em; }
 .chapter-nav .nav-dir { font-size: 0.74rem; letter-spacing: 0.14em; }
 .chapter-nav .nav-title { font-size: 1.15rem; letter-spacing: 0.05em; }
 .chapter-nav .nav-btn { font-size: 0.88rem; letter-spacing: 0.04em; }
+
+/* ---------- Footer legal strip: copyright and legal links ---------- */
+.sc-footer-legal { max-width: var(--page); margin: 0 auto; padding: 16px 32px 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; color: var(--black-forest-30); }
+.sc-footer-legal nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.sc-footer-legal a { color: #fff; text-decoration: none; }
+.sc-footer-legal a:hover { text-decoration: underline; color: var(--sunlit-clay-70); }
+.sc-footer:has(.sc-footer-legal) .sc-footer-in { padding-bottom: 20px; }
+@media (max-width: 760px) { .sc-footer-legal { padding: 14px 16px 20px; flex-direction: column; align-items: flex-start; } }
+
+.sc-footer-in > div:first-child p { max-width: 32ch; }
